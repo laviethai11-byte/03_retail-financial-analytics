@@ -246,14 +246,14 @@ Problem Framing · KPI Development · Business Insight Generation · Management 
 
 ### Financial Performance Overview
 
-![Financial Performance Overview](./screenshots/01-financial-performance-overview.png)
+![Financial Performance Overview](./03_screenshots/02_financial_performance.png)
 
 ### Financial Planning & Variance Analysis
 
-![Financial Planning](./screenshots/04-financial-planning-variance.png)
+![Financial Planning](./03_screenshots/05_financial_planning.png)
 
 ### Profit Improvement Simulator
 
-![Profit Improvement Simulator](./screenshots/05-profit-improvement-simulator.png)
+![Profit Improvement Simulator](./03_screenshots/06_profit_simulator.png)
 
-[View Full Report Showcase](./showcase/Retail_Financial_Performance.pdf)
+[View Full Report Showcase](./02_showcase/Global%20Ecommerce%20Finance.pdf)
