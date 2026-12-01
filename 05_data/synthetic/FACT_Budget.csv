@@ -1,0 +1,367 @@
+reporting_month,financial_account,department,budget_amount,planning_basis,data_origin,scenario_id
+2019-01,Net Sales,Commercial,12486.55,documented_synthetic_assumption,synthetic,BASE_V1
+2019-01,COGS,Merchandising,6118.41,documented_synthetic_assumption,synthetic,BASE_V1
+2019-01,Fulfillment,Operations,936.49,documented_synthetic_assumption,synthetic,BASE_V1
+2019-01,Payment Fees,Finance & Admin,349.62,documented_synthetic_assumption,synthetic,BASE_V1
+2019-01,Marketing,Marketing,5150.0,documented_synthetic_assumption,synthetic,BASE_V1
+2019-01,Operating Expenses,Corporate,24531.0,documented_synthetic_assumption,synthetic,BASE_V1
+2019-02,Net Sales,Commercial,12486.55,documented_synthetic_assumption,synthetic,BASE_V1
+2019-02,COGS,Merchandising,6118.41,documented_synthetic_assumption,synthetic,BASE_V1
+2019-02,Fulfillment,Operations,936.49,documented_synthetic_assumption,synthetic,BASE_V1
+2019-02,Payment Fees,Finance & Admin,349.62,documented_synthetic_assumption,synthetic,BASE_V1
+2019-02,Marketing,Marketing,5150.0,documented_synthetic_assumption,synthetic,BASE_V1
+2019-02,Operating Expenses,Corporate,24531.0,documented_synthetic_assumption,synthetic,BASE_V1
+2019-03,Net Sales,Commercial,13873.94,documented_synthetic_assumption,synthetic,BASE_V1
+2019-03,COGS,Merchandising,6798.23,documented_synthetic_assumption,synthetic,BASE_V1
+2019-03,Fulfillment,Operations,1040.55,documented_synthetic_assumption,synthetic,BASE_V1
+2019-03,Payment Fees,Finance & Admin,388.47,documented_synthetic_assumption,synthetic,BASE_V1
+2019-03,Marketing,Marketing,5150.0,documented_synthetic_assumption,synthetic,BASE_V1
+2019-03,Operating Expenses,Corporate,24531.0,documented_synthetic_assumption,synthetic,BASE_V1
+2019-04,Net Sales,Commercial,13873.94,documented_synthetic_assumption,synthetic,BASE_V1
+2019-04,COGS,Merchandising,6798.23,documented_synthetic_assumption,synthetic,BASE_V1
+2019-04,Fulfillment,Operations,1040.55,documented_synthetic_assumption,synthetic,BASE_V1
+2019-04,Payment Fees,Finance & Admin,388.47,documented_synthetic_assumption,synthetic,BASE_V1
+2019-04,Marketing,Marketing,5150.0,documented_synthetic_assumption,synthetic,BASE_V1
+2019-04,Operating Expenses,Corporate,24531.0,documented_synthetic_assumption,synthetic,BASE_V1
+2019-05,Net Sales,Commercial,13873.94,documented_synthetic_assumption,synthetic,BASE_V1
+2019-05,COGS,Merchandising,6798.23,documented_synthetic_assumption,synthetic,BASE_V1
+2019-05,Fulfillment,Operations,1040.55,documented_synthetic_assumption,synthetic,BASE_V1
+2019-05,Payment Fees,Finance & Admin,388.47,documented_synthetic_assumption,synthetic,BASE_V1
+2019-05,Marketing,Marketing,5150.0,documented_synthetic_assumption,synthetic,BASE_V1
+2019-05,Operating Expenses,Corporate,24531.0,documented_synthetic_assumption,synthetic,BASE_V1
+2019-06,Net Sales,Commercial,13873.94,documented_synthetic_assumption,synthetic,BASE_V1
+2019-06,COGS,Merchandising,6798.23,documented_synthetic_assumption,synthetic,BASE_V1
+2019-06,Fulfillment,Operations,1040.55,documented_synthetic_assumption,synthetic,BASE_V1
+2019-06,Payment Fees,Finance & Admin,388.47,documented_synthetic_assumption,synthetic,BASE_V1
+2019-06,Marketing,Marketing,5150.0,documented_synthetic_assumption,synthetic,BASE_V1
+2019-06,Operating Expenses,Corporate,24531.0,documented_synthetic_assumption,synthetic,BASE_V1
+2019-07,Net Sales,Commercial,13873.94,documented_synthetic_assumption,synthetic,BASE_V1
+2019-07,COGS,Merchandising,6798.23,documented_synthetic_assumption,synthetic,BASE_V1
+2019-07,Fulfillment,Operations,1040.55,documented_synthetic_assumption,synthetic,BASE_V1
+2019-07,Payment Fees,Finance & Admin,388.47,documented_synthetic_assumption,synthetic,BASE_V1
+2019-07,Marketing,Marketing,5150.0,documented_synthetic_assumption,synthetic,BASE_V1
+2019-07,Operating Expenses,Corporate,24531.0,documented_synthetic_assumption,synthetic,BASE_V1
+2019-08,Net Sales,Commercial,13873.94,documented_synthetic_assumption,synthetic,BASE_V1
+2019-08,COGS,Merchandising,6798.23,documented_synthetic_assumption,synthetic,BASE_V1
+2019-08,Fulfillment,Operations,1040.55,documented_synthetic_assumption,synthetic,BASE_V1
+2019-08,Payment Fees,Finance & Admin,388.47,documented_synthetic_assumption,synthetic,BASE_V1
+2019-08,Marketing,Marketing,5150.0,documented_synthetic_assumption,synthetic,BASE_V1
+2019-08,Operating Expenses,Corporate,24531.0,documented_synthetic_assumption,synthetic,BASE_V1
+2019-09,Net Sales,Commercial,13873.94,documented_synthetic_assumption,synthetic,BASE_V1
+2019-09,COGS,Merchandising,6798.23,documented_synthetic_assumption,synthetic,BASE_V1
+2019-09,Fulfillment,Operations,1040.55,documented_synthetic_assumption,synthetic,BASE_V1
+2019-09,Payment Fees,Finance & Admin,388.47,documented_synthetic_assumption,synthetic,BASE_V1
+2019-09,Marketing,Marketing,5150.0,documented_synthetic_assumption,synthetic,BASE_V1
+2019-09,Operating Expenses,Corporate,24531.0,documented_synthetic_assumption,synthetic,BASE_V1
+2019-10,Net Sales,Commercial,13873.94,documented_synthetic_assumption,synthetic,BASE_V1
+2019-10,COGS,Merchandising,6798.23,documented_synthetic_assumption,synthetic,BASE_V1
+2019-10,Fulfillment,Operations,1040.55,documented_synthetic_assumption,synthetic,BASE_V1
+2019-10,Payment Fees,Finance & Admin,388.47,documented_synthetic_assumption,synthetic,BASE_V1
+2019-10,Marketing,Marketing,5150.0,documented_synthetic_assumption,synthetic,BASE_V1
+2019-10,Operating Expenses,Corporate,24531.0,documented_synthetic_assumption,synthetic,BASE_V1
+2019-11,Net Sales,Commercial,18036.13,documented_synthetic_assumption,synthetic,BASE_V1
+2019-11,COGS,Merchandising,8837.7,documented_synthetic_assumption,synthetic,BASE_V1
+2019-11,Fulfillment,Operations,1352.71,documented_synthetic_assumption,synthetic,BASE_V1
+2019-11,Payment Fees,Finance & Admin,505.01,documented_synthetic_assumption,synthetic,BASE_V1
+2019-11,Marketing,Marketing,6695.0,documented_synthetic_assumption,synthetic,BASE_V1
+2019-11,Operating Expenses,Corporate,24531.0,documented_synthetic_assumption,synthetic,BASE_V1
+2019-12,Net Sales,Commercial,18036.13,documented_synthetic_assumption,synthetic,BASE_V1
+2019-12,COGS,Merchandising,8837.7,documented_synthetic_assumption,synthetic,BASE_V1
+2019-12,Fulfillment,Operations,1352.71,documented_synthetic_assumption,synthetic,BASE_V1
+2019-12,Payment Fees,Finance & Admin,505.01,documented_synthetic_assumption,synthetic,BASE_V1
+2019-12,Marketing,Marketing,6695.0,documented_synthetic_assumption,synthetic,BASE_V1
+2019-12,Operating Expenses,Corporate,24531.0,documented_synthetic_assumption,synthetic,BASE_V1
+2020-01,Net Sales,Commercial,1627.92,prior_year_same_month_8pct_growth,synthetic,BASE_V1
+2020-01,COGS,Merchandising,797.68,documented_synthetic_assumption,synthetic,BASE_V1
+2020-01,Fulfillment,Operations,122.09,documented_synthetic_assumption,synthetic,BASE_V1
+2020-01,Payment Fees,Finance & Admin,45.58,documented_synthetic_assumption,synthetic,BASE_V1
+2020-01,Marketing,Marketing,1714.82,documented_synthetic_assumption,synthetic,BASE_V1
+2020-01,Operating Expenses,Corporate,25512.24,documented_synthetic_assumption,synthetic,BASE_V1
+2020-02,Net Sales,Commercial,3885.99,prior_year_same_month_8pct_growth,synthetic,BASE_V1
+2020-02,COGS,Merchandising,1904.14,documented_synthetic_assumption,synthetic,BASE_V1
+2020-02,Fulfillment,Operations,291.45,documented_synthetic_assumption,synthetic,BASE_V1
+2020-02,Payment Fees,Finance & Admin,108.81,documented_synthetic_assumption,synthetic,BASE_V1
+2020-02,Marketing,Marketing,1714.82,documented_synthetic_assumption,synthetic,BASE_V1
+2020-02,Operating Expenses,Corporate,25512.24,documented_synthetic_assumption,synthetic,BASE_V1
+2020-03,Net Sales,Commercial,6330.69,prior_year_same_month_8pct_growth,synthetic,BASE_V1
+2020-03,COGS,Merchandising,3102.04,documented_synthetic_assumption,synthetic,BASE_V1
+2020-03,Fulfillment,Operations,474.8,documented_synthetic_assumption,synthetic,BASE_V1
+2020-03,Payment Fees,Finance & Admin,177.26,documented_synthetic_assumption,synthetic,BASE_V1
+2020-03,Marketing,Marketing,1714.82,documented_synthetic_assumption,synthetic,BASE_V1
+2020-03,Operating Expenses,Corporate,25512.24,documented_synthetic_assumption,synthetic,BASE_V1
+2020-04,Net Sales,Commercial,8600.09,prior_year_same_month_8pct_growth,synthetic,BASE_V1
+2020-04,COGS,Merchandising,4214.04,documented_synthetic_assumption,synthetic,BASE_V1
+2020-04,Fulfillment,Operations,645.01,documented_synthetic_assumption,synthetic,BASE_V1
+2020-04,Payment Fees,Finance & Admin,240.8,documented_synthetic_assumption,synthetic,BASE_V1
+2020-04,Marketing,Marketing,1714.82,documented_synthetic_assumption,synthetic,BASE_V1
+2020-04,Operating Expenses,Corporate,25512.24,documented_synthetic_assumption,synthetic,BASE_V1
+2020-05,Net Sales,Commercial,11026.31,prior_year_same_month_8pct_growth,synthetic,BASE_V1
+2020-05,COGS,Merchandising,5402.89,documented_synthetic_assumption,synthetic,BASE_V1
+2020-05,Fulfillment,Operations,826.97,documented_synthetic_assumption,synthetic,BASE_V1
+2020-05,Payment Fees,Finance & Admin,308.74,documented_synthetic_assumption,synthetic,BASE_V1
+2020-05,Marketing,Marketing,1714.82,documented_synthetic_assumption,synthetic,BASE_V1
+2020-05,Operating Expenses,Corporate,25512.24,documented_synthetic_assumption,synthetic,BASE_V1
+2020-06,Net Sales,Commercial,13228.24,prior_year_same_month_8pct_growth,synthetic,BASE_V1
+2020-06,COGS,Merchandising,6481.84,documented_synthetic_assumption,synthetic,BASE_V1
+2020-06,Fulfillment,Operations,992.12,documented_synthetic_assumption,synthetic,BASE_V1
+2020-06,Payment Fees,Finance & Admin,370.39,documented_synthetic_assumption,synthetic,BASE_V1
+2020-06,Marketing,Marketing,1714.82,documented_synthetic_assumption,synthetic,BASE_V1
+2020-06,Operating Expenses,Corporate,25512.24,documented_synthetic_assumption,synthetic,BASE_V1
+2020-07,Net Sales,Commercial,15570.73,prior_year_same_month_8pct_growth,synthetic,BASE_V1
+2020-07,COGS,Merchandising,7629.66,documented_synthetic_assumption,synthetic,BASE_V1
+2020-07,Fulfillment,Operations,1167.8,documented_synthetic_assumption,synthetic,BASE_V1
+2020-07,Payment Fees,Finance & Admin,435.98,documented_synthetic_assumption,synthetic,BASE_V1
+2020-07,Marketing,Marketing,1714.82,documented_synthetic_assumption,synthetic,BASE_V1
+2020-07,Operating Expenses,Corporate,25512.24,documented_synthetic_assumption,synthetic,BASE_V1
+2020-08,Net Sales,Commercial,17286.79,prior_year_same_month_8pct_growth,synthetic,BASE_V1
+2020-08,COGS,Merchandising,8470.53,documented_synthetic_assumption,synthetic,BASE_V1
+2020-08,Fulfillment,Operations,1296.51,documented_synthetic_assumption,synthetic,BASE_V1
+2020-08,Payment Fees,Finance & Admin,484.03,documented_synthetic_assumption,synthetic,BASE_V1
+2020-08,Marketing,Marketing,1714.82,documented_synthetic_assumption,synthetic,BASE_V1
+2020-08,Operating Expenses,Corporate,25512.24,documented_synthetic_assumption,synthetic,BASE_V1
+2020-09,Net Sales,Commercial,24685.65,prior_year_same_month_8pct_growth,synthetic,BASE_V1
+2020-09,COGS,Merchandising,12095.97,documented_synthetic_assumption,synthetic,BASE_V1
+2020-09,Fulfillment,Operations,1851.42,documented_synthetic_assumption,synthetic,BASE_V1
+2020-09,Payment Fees,Finance & Admin,691.2,documented_synthetic_assumption,synthetic,BASE_V1
+2020-09,Marketing,Marketing,1714.82,documented_synthetic_assumption,synthetic,BASE_V1
+2020-09,Operating Expenses,Corporate,25512.24,documented_synthetic_assumption,synthetic,BASE_V1
+2020-10,Net Sales,Commercial,23927.24,prior_year_same_month_8pct_growth,synthetic,BASE_V1
+2020-10,COGS,Merchandising,11724.35,documented_synthetic_assumption,synthetic,BASE_V1
+2020-10,Fulfillment,Operations,1794.54,documented_synthetic_assumption,synthetic,BASE_V1
+2020-10,Payment Fees,Finance & Admin,669.96,documented_synthetic_assumption,synthetic,BASE_V1
+2020-10,Marketing,Marketing,1714.82,documented_synthetic_assumption,synthetic,BASE_V1
+2020-10,Operating Expenses,Corporate,25512.24,documented_synthetic_assumption,synthetic,BASE_V1
+2020-11,Net Sales,Commercial,21373.64,prior_year_same_month_8pct_growth,synthetic,BASE_V1
+2020-11,COGS,Merchandising,10473.08,documented_synthetic_assumption,synthetic,BASE_V1
+2020-11,Fulfillment,Operations,1603.02,documented_synthetic_assumption,synthetic,BASE_V1
+2020-11,Payment Fees,Finance & Admin,598.46,documented_synthetic_assumption,synthetic,BASE_V1
+2020-11,Marketing,Marketing,2229.27,documented_synthetic_assumption,synthetic,BASE_V1
+2020-11,Operating Expenses,Corporate,25512.24,documented_synthetic_assumption,synthetic,BASE_V1
+2020-12,Net Sales,Commercial,32263.01,prior_year_same_month_8pct_growth,synthetic,BASE_V1
+2020-12,COGS,Merchandising,15808.87,documented_synthetic_assumption,synthetic,BASE_V1
+2020-12,Fulfillment,Operations,2419.73,documented_synthetic_assumption,synthetic,BASE_V1
+2020-12,Payment Fees,Finance & Admin,903.36,documented_synthetic_assumption,synthetic,BASE_V1
+2020-12,Marketing,Marketing,2229.27,documented_synthetic_assumption,synthetic,BASE_V1
+2020-12,Operating Expenses,Corporate,25512.24,documented_synthetic_assumption,synthetic,BASE_V1
+2021-01,Net Sales,Commercial,36297.01,prior_year_same_month_8pct_growth,synthetic,BASE_V1
+2021-01,COGS,Merchandising,17785.53,documented_synthetic_assumption,synthetic,BASE_V1
+2021-01,Fulfillment,Operations,2722.28,documented_synthetic_assumption,synthetic,BASE_V1
+2021-01,Payment Fees,Finance & Admin,1016.32,documented_synthetic_assumption,synthetic,BASE_V1
+2021-01,Marketing,Marketing,5798.74,documented_synthetic_assumption,synthetic,BASE_V1
+2021-01,Operating Expenses,Corporate,26532.73,documented_synthetic_assumption,synthetic,BASE_V1
+2021-02,Net Sales,Commercial,36020.8,prior_year_same_month_8pct_growth,synthetic,BASE_V1
+2021-02,COGS,Merchandising,17650.19,documented_synthetic_assumption,synthetic,BASE_V1
+2021-02,Fulfillment,Operations,2701.56,documented_synthetic_assumption,synthetic,BASE_V1
+2021-02,Payment Fees,Finance & Admin,1008.58,documented_synthetic_assumption,synthetic,BASE_V1
+2021-02,Marketing,Marketing,5798.74,documented_synthetic_assumption,synthetic,BASE_V1
+2021-02,Operating Expenses,Corporate,26532.73,documented_synthetic_assumption,synthetic,BASE_V1
+2021-03,Net Sales,Commercial,36278.18,prior_year_same_month_8pct_growth,synthetic,BASE_V1
+2021-03,COGS,Merchandising,17776.31,documented_synthetic_assumption,synthetic,BASE_V1
+2021-03,Fulfillment,Operations,2720.86,documented_synthetic_assumption,synthetic,BASE_V1
+2021-03,Payment Fees,Finance & Admin,1015.79,documented_synthetic_assumption,synthetic,BASE_V1
+2021-03,Marketing,Marketing,5798.74,documented_synthetic_assumption,synthetic,BASE_V1
+2021-03,Operating Expenses,Corporate,26532.73,documented_synthetic_assumption,synthetic,BASE_V1
+2021-04,Net Sales,Commercial,41646.11,prior_year_same_month_8pct_growth,synthetic,BASE_V1
+2021-04,COGS,Merchandising,20406.59,documented_synthetic_assumption,synthetic,BASE_V1
+2021-04,Fulfillment,Operations,3123.46,documented_synthetic_assumption,synthetic,BASE_V1
+2021-04,Payment Fees,Finance & Admin,1166.09,documented_synthetic_assumption,synthetic,BASE_V1
+2021-04,Marketing,Marketing,5798.74,documented_synthetic_assumption,synthetic,BASE_V1
+2021-04,Operating Expenses,Corporate,26532.73,documented_synthetic_assumption,synthetic,BASE_V1
+2021-05,Net Sales,Commercial,45748.12,prior_year_same_month_8pct_growth,synthetic,BASE_V1
+2021-05,COGS,Merchandising,22416.58,documented_synthetic_assumption,synthetic,BASE_V1
+2021-05,Fulfillment,Operations,3431.11,documented_synthetic_assumption,synthetic,BASE_V1
+2021-05,Payment Fees,Finance & Admin,1280.95,documented_synthetic_assumption,synthetic,BASE_V1
+2021-05,Marketing,Marketing,5798.74,documented_synthetic_assumption,synthetic,BASE_V1
+2021-05,Operating Expenses,Corporate,26532.73,documented_synthetic_assumption,synthetic,BASE_V1
+2021-06,Net Sales,Commercial,51042.63,prior_year_same_month_8pct_growth,synthetic,BASE_V1
+2021-06,COGS,Merchandising,25010.89,documented_synthetic_assumption,synthetic,BASE_V1
+2021-06,Fulfillment,Operations,3828.2,documented_synthetic_assumption,synthetic,BASE_V1
+2021-06,Payment Fees,Finance & Admin,1429.19,documented_synthetic_assumption,synthetic,BASE_V1
+2021-06,Marketing,Marketing,5798.74,documented_synthetic_assumption,synthetic,BASE_V1
+2021-06,Operating Expenses,Corporate,26532.73,documented_synthetic_assumption,synthetic,BASE_V1
+2021-07,Net Sales,Commercial,54675.0,prior_year_same_month_8pct_growth,synthetic,BASE_V1
+2021-07,COGS,Merchandising,26790.75,documented_synthetic_assumption,synthetic,BASE_V1
+2021-07,Fulfillment,Operations,4100.62,documented_synthetic_assumption,synthetic,BASE_V1
+2021-07,Payment Fees,Finance & Admin,1530.9,documented_synthetic_assumption,synthetic,BASE_V1
+2021-07,Marketing,Marketing,5798.74,documented_synthetic_assumption,synthetic,BASE_V1
+2021-07,Operating Expenses,Corporate,26532.73,documented_synthetic_assumption,synthetic,BASE_V1
+2021-08,Net Sales,Commercial,52148.24,prior_year_same_month_8pct_growth,synthetic,BASE_V1
+2021-08,COGS,Merchandising,25552.64,documented_synthetic_assumption,synthetic,BASE_V1
+2021-08,Fulfillment,Operations,3911.12,documented_synthetic_assumption,synthetic,BASE_V1
+2021-08,Payment Fees,Finance & Admin,1460.15,documented_synthetic_assumption,synthetic,BASE_V1
+2021-08,Marketing,Marketing,5798.74,documented_synthetic_assumption,synthetic,BASE_V1
+2021-08,Operating Expenses,Corporate,26532.73,documented_synthetic_assumption,synthetic,BASE_V1
+2021-09,Net Sales,Commercial,54865.38,prior_year_same_month_8pct_growth,synthetic,BASE_V1
+2021-09,COGS,Merchandising,26884.04,documented_synthetic_assumption,synthetic,BASE_V1
+2021-09,Fulfillment,Operations,4114.9,documented_synthetic_assumption,synthetic,BASE_V1
+2021-09,Payment Fees,Finance & Admin,1536.23,documented_synthetic_assumption,synthetic,BASE_V1
+2021-09,Marketing,Marketing,5798.74,documented_synthetic_assumption,synthetic,BASE_V1
+2021-09,Operating Expenses,Corporate,26532.73,documented_synthetic_assumption,synthetic,BASE_V1
+2021-10,Net Sales,Commercial,60028.57,prior_year_same_month_8pct_growth,synthetic,BASE_V1
+2021-10,COGS,Merchandising,29414.0,documented_synthetic_assumption,synthetic,BASE_V1
+2021-10,Fulfillment,Operations,4502.14,documented_synthetic_assumption,synthetic,BASE_V1
+2021-10,Payment Fees,Finance & Admin,1680.8,documented_synthetic_assumption,synthetic,BASE_V1
+2021-10,Marketing,Marketing,5798.74,documented_synthetic_assumption,synthetic,BASE_V1
+2021-10,Operating Expenses,Corporate,26532.73,documented_synthetic_assumption,synthetic,BASE_V1
+2021-11,Net Sales,Commercial,67040.52,prior_year_same_month_8pct_growth,synthetic,BASE_V1
+2021-11,COGS,Merchandising,32849.85,documented_synthetic_assumption,synthetic,BASE_V1
+2021-11,Fulfillment,Operations,5028.04,documented_synthetic_assumption,synthetic,BASE_V1
+2021-11,Payment Fees,Finance & Admin,1877.13,documented_synthetic_assumption,synthetic,BASE_V1
+2021-11,Marketing,Marketing,7538.36,documented_synthetic_assumption,synthetic,BASE_V1
+2021-11,Operating Expenses,Corporate,26532.73,documented_synthetic_assumption,synthetic,BASE_V1
+2021-12,Net Sales,Commercial,72232.84,prior_year_same_month_8pct_growth,synthetic,BASE_V1
+2021-12,COGS,Merchandising,35394.09,documented_synthetic_assumption,synthetic,BASE_V1
+2021-12,Fulfillment,Operations,5417.46,documented_synthetic_assumption,synthetic,BASE_V1
+2021-12,Payment Fees,Finance & Admin,2022.52,documented_synthetic_assumption,synthetic,BASE_V1
+2021-12,Marketing,Marketing,7538.36,documented_synthetic_assumption,synthetic,BASE_V1
+2021-12,Operating Expenses,Corporate,26532.73,documented_synthetic_assumption,synthetic,BASE_V1
+2022-01,Net Sales,Commercial,85542.35,prior_year_same_month_8pct_growth,synthetic,BASE_V1
+2022-01,COGS,Merchandising,41915.75,documented_synthetic_assumption,synthetic,BASE_V1
+2022-01,Fulfillment,Operations,6415.68,documented_synthetic_assumption,synthetic,BASE_V1
+2022-01,Payment Fees,Finance & Admin,2395.19,documented_synthetic_assumption,synthetic,BASE_V1
+2022-01,Marketing,Marketing,11232.09,documented_synthetic_assumption,synthetic,BASE_V1
+2022-01,Operating Expenses,Corporate,27594.04,documented_synthetic_assumption,synthetic,BASE_V1
+2022-02,Net Sales,Commercial,70300.74,prior_year_same_month_8pct_growth,synthetic,BASE_V1
+2022-02,COGS,Merchandising,34447.36,documented_synthetic_assumption,synthetic,BASE_V1
+2022-02,Fulfillment,Operations,5272.56,documented_synthetic_assumption,synthetic,BASE_V1
+2022-02,Payment Fees,Finance & Admin,1968.42,documented_synthetic_assumption,synthetic,BASE_V1
+2022-02,Marketing,Marketing,11232.09,documented_synthetic_assumption,synthetic,BASE_V1
+2022-02,Operating Expenses,Corporate,27594.04,documented_synthetic_assumption,synthetic,BASE_V1
+2022-03,Net Sales,Commercial,82848.86,prior_year_same_month_8pct_growth,synthetic,BASE_V1
+2022-03,COGS,Merchandising,40595.94,documented_synthetic_assumption,synthetic,BASE_V1
+2022-03,Fulfillment,Operations,6213.66,documented_synthetic_assumption,synthetic,BASE_V1
+2022-03,Payment Fees,Finance & Admin,2319.77,documented_synthetic_assumption,synthetic,BASE_V1
+2022-03,Marketing,Marketing,11232.09,documented_synthetic_assumption,synthetic,BASE_V1
+2022-03,Operating Expenses,Corporate,27594.04,documented_synthetic_assumption,synthetic,BASE_V1
+2022-04,Net Sales,Commercial,81498.13,prior_year_same_month_8pct_growth,synthetic,BASE_V1
+2022-04,COGS,Merchandising,39934.08,documented_synthetic_assumption,synthetic,BASE_V1
+2022-04,Fulfillment,Operations,6112.36,documented_synthetic_assumption,synthetic,BASE_V1
+2022-04,Payment Fees,Finance & Admin,2281.95,documented_synthetic_assumption,synthetic,BASE_V1
+2022-04,Marketing,Marketing,11232.09,documented_synthetic_assumption,synthetic,BASE_V1
+2022-04,Operating Expenses,Corporate,27594.04,documented_synthetic_assumption,synthetic,BASE_V1
+2022-05,Net Sales,Commercial,95279.84,prior_year_same_month_8pct_growth,synthetic,BASE_V1
+2022-05,COGS,Merchandising,46687.12,documented_synthetic_assumption,synthetic,BASE_V1
+2022-05,Fulfillment,Operations,7145.99,documented_synthetic_assumption,synthetic,BASE_V1
+2022-05,Payment Fees,Finance & Admin,2667.84,documented_synthetic_assumption,synthetic,BASE_V1
+2022-05,Marketing,Marketing,11232.09,documented_synthetic_assumption,synthetic,BASE_V1
+2022-05,Operating Expenses,Corporate,27594.04,documented_synthetic_assumption,synthetic,BASE_V1
+2022-06,Net Sales,Commercial,91635.61,prior_year_same_month_8pct_growth,synthetic,BASE_V1
+2022-06,COGS,Merchandising,44901.45,documented_synthetic_assumption,synthetic,BASE_V1
+2022-06,Fulfillment,Operations,6872.67,documented_synthetic_assumption,synthetic,BASE_V1
+2022-06,Payment Fees,Finance & Admin,2565.8,documented_synthetic_assumption,synthetic,BASE_V1
+2022-06,Marketing,Marketing,11232.09,documented_synthetic_assumption,synthetic,BASE_V1
+2022-06,Operating Expenses,Corporate,27594.04,documented_synthetic_assumption,synthetic,BASE_V1
+2022-07,Net Sales,Commercial,91098.76,prior_year_same_month_8pct_growth,synthetic,BASE_V1
+2022-07,COGS,Merchandising,44638.39,documented_synthetic_assumption,synthetic,BASE_V1
+2022-07,Fulfillment,Operations,6832.41,documented_synthetic_assumption,synthetic,BASE_V1
+2022-07,Payment Fees,Finance & Admin,2550.77,documented_synthetic_assumption,synthetic,BASE_V1
+2022-07,Marketing,Marketing,11232.09,documented_synthetic_assumption,synthetic,BASE_V1
+2022-07,Operating Expenses,Corporate,27594.04,documented_synthetic_assumption,synthetic,BASE_V1
+2022-08,Net Sales,Commercial,105820.03,prior_year_same_month_8pct_growth,synthetic,BASE_V1
+2022-08,COGS,Merchandising,51851.81,documented_synthetic_assumption,synthetic,BASE_V1
+2022-08,Fulfillment,Operations,7936.5,documented_synthetic_assumption,synthetic,BASE_V1
+2022-08,Payment Fees,Finance & Admin,2962.96,documented_synthetic_assumption,synthetic,BASE_V1
+2022-08,Marketing,Marketing,11232.09,documented_synthetic_assumption,synthetic,BASE_V1
+2022-08,Operating Expenses,Corporate,27594.04,documented_synthetic_assumption,synthetic,BASE_V1
+2022-09,Net Sales,Commercial,112412.9,prior_year_same_month_8pct_growth,synthetic,BASE_V1
+2022-09,COGS,Merchandising,55082.32,documented_synthetic_assumption,synthetic,BASE_V1
+2022-09,Fulfillment,Operations,8430.97,documented_synthetic_assumption,synthetic,BASE_V1
+2022-09,Payment Fees,Finance & Admin,3147.56,documented_synthetic_assumption,synthetic,BASE_V1
+2022-09,Marketing,Marketing,11232.09,documented_synthetic_assumption,synthetic,BASE_V1
+2022-09,Operating Expenses,Corporate,27594.04,documented_synthetic_assumption,synthetic,BASE_V1
+2022-10,Net Sales,Commercial,115639.51,prior_year_same_month_8pct_growth,synthetic,BASE_V1
+2022-10,COGS,Merchandising,56663.36,documented_synthetic_assumption,synthetic,BASE_V1
+2022-10,Fulfillment,Operations,8672.96,documented_synthetic_assumption,synthetic,BASE_V1
+2022-10,Payment Fees,Finance & Admin,3237.91,documented_synthetic_assumption,synthetic,BASE_V1
+2022-10,Marketing,Marketing,11232.09,documented_synthetic_assumption,synthetic,BASE_V1
+2022-10,Operating Expenses,Corporate,27594.04,documented_synthetic_assumption,synthetic,BASE_V1
+2022-11,Net Sales,Commercial,119478.23,prior_year_same_month_8pct_growth,synthetic,BASE_V1
+2022-11,COGS,Merchandising,58544.33,documented_synthetic_assumption,synthetic,BASE_V1
+2022-11,Fulfillment,Operations,8960.87,documented_synthetic_assumption,synthetic,BASE_V1
+2022-11,Payment Fees,Finance & Admin,3345.39,documented_synthetic_assumption,synthetic,BASE_V1
+2022-11,Marketing,Marketing,14601.71,documented_synthetic_assumption,synthetic,BASE_V1
+2022-11,Operating Expenses,Corporate,27594.04,documented_synthetic_assumption,synthetic,BASE_V1
+2022-12,Net Sales,Commercial,126178.25,prior_year_same_month_8pct_growth,synthetic,BASE_V1
+2022-12,COGS,Merchandising,61827.34,documented_synthetic_assumption,synthetic,BASE_V1
+2022-12,Fulfillment,Operations,9463.37,documented_synthetic_assumption,synthetic,BASE_V1
+2022-12,Payment Fees,Finance & Admin,3532.99,documented_synthetic_assumption,synthetic,BASE_V1
+2022-12,Marketing,Marketing,14601.71,documented_synthetic_assumption,synthetic,BASE_V1
+2022-12,Operating Expenses,Corporate,27594.04,documented_synthetic_assumption,synthetic,BASE_V1
+2023-01,Net Sales,Commercial,130695.97,prior_year_same_month_8pct_growth,synthetic,BASE_V1
+2023-01,COGS,Merchandising,64041.03,documented_synthetic_assumption,synthetic,BASE_V1
+2023-01,Fulfillment,Operations,9802.2,documented_synthetic_assumption,synthetic,BASE_V1
+2023-01,Payment Fees,Finance & Admin,3659.49,documented_synthetic_assumption,synthetic,BASE_V1
+2023-01,Marketing,Marketing,19288.93,documented_synthetic_assumption,synthetic,BASE_V1
+2023-01,Operating Expenses,Corporate,28697.8,documented_synthetic_assumption,synthetic,BASE_V1
+2023-02,Net Sales,Commercial,116190.59,prior_year_same_month_8pct_growth,synthetic,BASE_V1
+2023-02,COGS,Merchandising,56933.39,documented_synthetic_assumption,synthetic,BASE_V1
+2023-02,Fulfillment,Operations,8714.29,documented_synthetic_assumption,synthetic,BASE_V1
+2023-02,Payment Fees,Finance & Admin,3253.34,documented_synthetic_assumption,synthetic,BASE_V1
+2023-02,Marketing,Marketing,19288.93,documented_synthetic_assumption,synthetic,BASE_V1
+2023-02,Operating Expenses,Corporate,28697.8,documented_synthetic_assumption,synthetic,BASE_V1
+2023-03,Net Sales,Commercial,139864.42,prior_year_same_month_8pct_growth,synthetic,BASE_V1
+2023-03,COGS,Merchandising,68533.57,documented_synthetic_assumption,synthetic,BASE_V1
+2023-03,Fulfillment,Operations,10489.83,documented_synthetic_assumption,synthetic,BASE_V1
+2023-03,Payment Fees,Finance & Admin,3916.2,documented_synthetic_assumption,synthetic,BASE_V1
+2023-03,Marketing,Marketing,19288.93,documented_synthetic_assumption,synthetic,BASE_V1
+2023-03,Operating Expenses,Corporate,28697.8,documented_synthetic_assumption,synthetic,BASE_V1
+2023-04,Net Sales,Commercial,144282.79,prior_year_same_month_8pct_growth,synthetic,BASE_V1
+2023-04,COGS,Merchandising,70698.57,documented_synthetic_assumption,synthetic,BASE_V1
+2023-04,Fulfillment,Operations,10821.21,documented_synthetic_assumption,synthetic,BASE_V1
+2023-04,Payment Fees,Finance & Admin,4039.92,documented_synthetic_assumption,synthetic,BASE_V1
+2023-04,Marketing,Marketing,19288.93,documented_synthetic_assumption,synthetic,BASE_V1
+2023-04,Operating Expenses,Corporate,28697.8,documented_synthetic_assumption,synthetic,BASE_V1
+2023-05,Net Sales,Commercial,160658.2,prior_year_same_month_8pct_growth,synthetic,BASE_V1
+2023-05,COGS,Merchandising,78722.52,documented_synthetic_assumption,synthetic,BASE_V1
+2023-05,Fulfillment,Operations,12049.36,documented_synthetic_assumption,synthetic,BASE_V1
+2023-05,Payment Fees,Finance & Admin,4498.43,documented_synthetic_assumption,synthetic,BASE_V1
+2023-05,Marketing,Marketing,19288.93,documented_synthetic_assumption,synthetic,BASE_V1
+2023-05,Operating Expenses,Corporate,28697.8,documented_synthetic_assumption,synthetic,BASE_V1
+2023-06,Net Sales,Commercial,158758.11,prior_year_same_month_8pct_growth,synthetic,BASE_V1
+2023-06,COGS,Merchandising,77791.47,documented_synthetic_assumption,synthetic,BASE_V1
+2023-06,Fulfillment,Operations,11906.86,documented_synthetic_assumption,synthetic,BASE_V1
+2023-06,Payment Fees,Finance & Admin,4445.23,documented_synthetic_assumption,synthetic,BASE_V1
+2023-06,Marketing,Marketing,19288.93,documented_synthetic_assumption,synthetic,BASE_V1
+2023-06,Operating Expenses,Corporate,28697.8,documented_synthetic_assumption,synthetic,BASE_V1
+2023-07,Net Sales,Commercial,175367.31,prior_year_same_month_8pct_growth,synthetic,BASE_V1
+2023-07,COGS,Merchandising,85929.98,documented_synthetic_assumption,synthetic,BASE_V1
+2023-07,Fulfillment,Operations,13152.55,documented_synthetic_assumption,synthetic,BASE_V1
+2023-07,Payment Fees,Finance & Admin,4910.28,documented_synthetic_assumption,synthetic,BASE_V1
+2023-07,Marketing,Marketing,19288.93,documented_synthetic_assumption,synthetic,BASE_V1
+2023-07,Operating Expenses,Corporate,28697.8,documented_synthetic_assumption,synthetic,BASE_V1
+2023-08,Net Sales,Commercial,178176.91,prior_year_same_month_8pct_growth,synthetic,BASE_V1
+2023-08,COGS,Merchandising,87306.69,documented_synthetic_assumption,synthetic,BASE_V1
+2023-08,Fulfillment,Operations,13363.27,documented_synthetic_assumption,synthetic,BASE_V1
+2023-08,Payment Fees,Finance & Admin,4988.95,documented_synthetic_assumption,synthetic,BASE_V1
+2023-08,Marketing,Marketing,19288.93,documented_synthetic_assumption,synthetic,BASE_V1
+2023-08,Operating Expenses,Corporate,28697.8,documented_synthetic_assumption,synthetic,BASE_V1
+2023-09,Net Sales,Commercial,177052.48,prior_year_same_month_8pct_growth,synthetic,BASE_V1
+2023-09,COGS,Merchandising,86755.72,documented_synthetic_assumption,synthetic,BASE_V1
+2023-09,Fulfillment,Operations,13278.94,documented_synthetic_assumption,synthetic,BASE_V1
+2023-09,Payment Fees,Finance & Admin,4957.47,documented_synthetic_assumption,synthetic,BASE_V1
+2023-09,Marketing,Marketing,19288.93,documented_synthetic_assumption,synthetic,BASE_V1
+2023-09,Operating Expenses,Corporate,28697.8,documented_synthetic_assumption,synthetic,BASE_V1
+2023-10,Net Sales,Commercial,211421.2,prior_year_same_month_8pct_growth,synthetic,BASE_V1
+2023-10,COGS,Merchandising,103596.39,documented_synthetic_assumption,synthetic,BASE_V1
+2023-10,Fulfillment,Operations,15856.59,documented_synthetic_assumption,synthetic,BASE_V1
+2023-10,Payment Fees,Finance & Admin,5919.79,documented_synthetic_assumption,synthetic,BASE_V1
+2023-10,Marketing,Marketing,19288.93,documented_synthetic_assumption,synthetic,BASE_V1
+2023-10,Operating Expenses,Corporate,28697.8,documented_synthetic_assumption,synthetic,BASE_V1
+2023-11,Net Sales,Commercial,208837.97,prior_year_same_month_8pct_growth,synthetic,BASE_V1
+2023-11,COGS,Merchandising,102330.61,documented_synthetic_assumption,synthetic,BASE_V1
+2023-11,Fulfillment,Operations,15662.85,documented_synthetic_assumption,synthetic,BASE_V1
+2023-11,Payment Fees,Finance & Admin,5847.46,documented_synthetic_assumption,synthetic,BASE_V1
+2023-11,Marketing,Marketing,25075.61,documented_synthetic_assumption,synthetic,BASE_V1
+2023-11,Operating Expenses,Corporate,28697.8,documented_synthetic_assumption,synthetic,BASE_V1
+2023-12,Net Sales,Commercial,221222.8,prior_year_same_month_8pct_growth,synthetic,BASE_V1
+2023-12,COGS,Merchandising,108399.17,documented_synthetic_assumption,synthetic,BASE_V1
+2023-12,Fulfillment,Operations,16591.71,documented_synthetic_assumption,synthetic,BASE_V1
+2023-12,Payment Fees,Finance & Admin,6194.24,documented_synthetic_assumption,synthetic,BASE_V1
+2023-12,Marketing,Marketing,25075.61,documented_synthetic_assumption,synthetic,BASE_V1
+2023-12,Operating Expenses,Corporate,28697.8,documented_synthetic_assumption,synthetic,BASE_V1
+2024-01,Net Sales,Commercial,231157.44,prior_year_same_month_8pct_growth,synthetic,BASE_V1
+2024-01,COGS,Merchandising,113267.15,documented_synthetic_assumption,synthetic,BASE_V1
+2024-01,Fulfillment,Operations,17336.81,documented_synthetic_assumption,synthetic,BASE_V1
+2024-01,Payment Fees,Finance & Admin,6472.41,documented_synthetic_assumption,synthetic,BASE_V1
+2024-01,Marketing,Marketing,39506.47,documented_synthetic_assumption,synthetic,BASE_V1
+2024-01,Operating Expenses,Corporate,29845.71,documented_synthetic_assumption,synthetic,BASE_V1

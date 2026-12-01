@@ -1,0 +1,428 @@
+reporting_month,department,account,cost_behavior,expense_amount,data_origin,scenario_id
+2019-01,Operations,Payroll,Fixed,9564.06,synthetic,BASE_V1
+2019-01,Technology,Payroll,Fixed,4461.78,synthetic,BASE_V1
+2019-01,Finance & Admin,Payroll,Fixed,3978.63,synthetic,BASE_V1
+2019-01,Technology,Software & Cloud,Semi-variable,1862.54,synthetic,BASE_V1
+2019-01,Operations,Warehouse Rent,Fixed,2607.95,synthetic,BASE_V1
+2019-01,Finance & Admin,Professional Services,Fixed,900.5,synthetic,BASE_V1
+2019-01,Finance & Admin,General & Admin,Fixed,643.96,synthetic,BASE_V1
+2019-02,Operations,Payroll,Fixed,9597.84,synthetic,BASE_V1
+2019-02,Technology,Payroll,Fixed,4440.95,synthetic,BASE_V1
+2019-02,Finance & Admin,Payroll,Fixed,3978.09,synthetic,BASE_V1
+2019-02,Technology,Software & Cloud,Semi-variable,1904.5,synthetic,BASE_V1
+2019-02,Operations,Warehouse Rent,Fixed,2604.46,synthetic,BASE_V1
+2019-02,Finance & Admin,Professional Services,Fixed,909.49,synthetic,BASE_V1
+2019-02,Finance & Admin,General & Admin,Fixed,648.19,synthetic,BASE_V1
+2019-03,Operations,Payroll,Fixed,9497.77,synthetic,BASE_V1
+2019-03,Technology,Payroll,Fixed,4460.21,synthetic,BASE_V1
+2019-03,Finance & Admin,Payroll,Fixed,3969.65,synthetic,BASE_V1
+2019-03,Technology,Software & Cloud,Semi-variable,1936.9,synthetic,BASE_V1
+2019-03,Operations,Warehouse Rent,Fixed,2572.84,synthetic,BASE_V1
+2019-03,Finance & Admin,Professional Services,Fixed,916.68,synthetic,BASE_V1
+2019-03,Finance & Admin,General & Admin,Fixed,641.0,synthetic,BASE_V1
+2019-04,Operations,Payroll,Fixed,9338.22,synthetic,BASE_V1
+2019-04,Technology,Payroll,Fixed,4534.4,synthetic,BASE_V1
+2019-04,Finance & Admin,Payroll,Fixed,3967.91,synthetic,BASE_V1
+2019-04,Technology,Software & Cloud,Semi-variable,1924.89,synthetic,BASE_V1
+2019-04,Operations,Warehouse Rent,Fixed,2647.58,synthetic,BASE_V1
+2019-04,Finance & Admin,Professional Services,Fixed,909.91,synthetic,BASE_V1
+2019-04,Finance & Admin,General & Admin,Fixed,656.73,synthetic,BASE_V1
+2019-05,Operations,Payroll,Fixed,9464.01,synthetic,BASE_V1
+2019-05,Technology,Payroll,Fixed,4479.34,synthetic,BASE_V1
+2019-05,Finance & Admin,Payroll,Fixed,3981.81,synthetic,BASE_V1
+2019-05,Technology,Software & Cloud,Semi-variable,1877.56,synthetic,BASE_V1
+2019-05,Operations,Warehouse Rent,Fixed,2609.17,synthetic,BASE_V1
+2019-05,Finance & Admin,Professional Services,Fixed,899.21,synthetic,BASE_V1
+2019-05,Finance & Admin,General & Admin,Fixed,643.38,synthetic,BASE_V1
+2019-06,Operations,Payroll,Fixed,9669.27,synthetic,BASE_V1
+2019-06,Technology,Payroll,Fixed,4422.41,synthetic,BASE_V1
+2019-06,Finance & Admin,Payroll,Fixed,4011.4,synthetic,BASE_V1
+2019-06,Technology,Software & Cloud,Semi-variable,1865.8,synthetic,BASE_V1
+2019-06,Operations,Warehouse Rent,Fixed,2614.28,synthetic,BASE_V1
+2019-06,Finance & Admin,Professional Services,Fixed,896.49,synthetic,BASE_V1
+2019-06,Finance & Admin,General & Admin,Fixed,660.01,synthetic,BASE_V1
+2019-07,Operations,Payroll,Fixed,9325.77,synthetic,BASE_V1
+2019-07,Technology,Payroll,Fixed,4511.68,synthetic,BASE_V1
+2019-07,Finance & Admin,Payroll,Fixed,4049.7,synthetic,BASE_V1
+2019-07,Technology,Software & Cloud,Semi-variable,1922.33,synthetic,BASE_V1
+2019-07,Operations,Warehouse Rent,Fixed,2607.38,synthetic,BASE_V1
+2019-07,Finance & Admin,Professional Services,Fixed,903.05,synthetic,BASE_V1
+2019-07,Finance & Admin,General & Admin,Fixed,656.89,synthetic,BASE_V1
+2019-08,Operations,Payroll,Fixed,9585.55,synthetic,BASE_V1
+2019-08,Technology,Payroll,Fixed,4445.36,synthetic,BASE_V1
+2019-08,Finance & Admin,Payroll,Fixed,4048.3,synthetic,BASE_V1
+2019-08,Technology,Software & Cloud,Semi-variable,1885.09,synthetic,BASE_V1
+2019-08,Operations,Warehouse Rent,Fixed,2601.18,synthetic,BASE_V1
+2019-08,Finance & Admin,Professional Services,Fixed,888.33,synthetic,BASE_V1
+2019-08,Finance & Admin,General & Admin,Fixed,641.63,synthetic,BASE_V1
+2019-09,Operations,Payroll,Fixed,9564.99,synthetic,BASE_V1
+2019-09,Technology,Payroll,Fixed,4543.31,synthetic,BASE_V1
+2019-09,Finance & Admin,Payroll,Fixed,3939.14,synthetic,BASE_V1
+2019-09,Technology,Software & Cloud,Semi-variable,1878.62,synthetic,BASE_V1
+2019-09,Operations,Warehouse Rent,Fixed,2616.46,synthetic,BASE_V1
+2019-09,Finance & Admin,Professional Services,Fixed,886.27,synthetic,BASE_V1
+2019-09,Finance & Admin,General & Admin,Fixed,641.44,synthetic,BASE_V1
+2019-10,Operations,Payroll,Fixed,9566.76,synthetic,BASE_V1
+2019-10,Technology,Payroll,Fixed,4525.09,synthetic,BASE_V1
+2019-10,Finance & Admin,Payroll,Fixed,4057.31,synthetic,BASE_V1
+2019-10,Technology,Software & Cloud,Semi-variable,1898.66,synthetic,BASE_V1
+2019-10,Operations,Warehouse Rent,Fixed,2566.77,synthetic,BASE_V1
+2019-10,Finance & Admin,Professional Services,Fixed,882.53,synthetic,BASE_V1
+2019-10,Finance & Admin,General & Admin,Fixed,659.57,synthetic,BASE_V1
+2019-11,Operations,Payroll,Fixed,9338.14,synthetic,BASE_V1
+2019-11,Technology,Payroll,Fixed,4532.25,synthetic,BASE_V1
+2019-11,Finance & Admin,Payroll,Fixed,3927.76,synthetic,BASE_V1
+2019-11,Technology,Software & Cloud,Semi-variable,1925.79,synthetic,BASE_V1
+2019-11,Operations,Warehouse Rent,Fixed,2620.4,synthetic,BASE_V1
+2019-11,Finance & Admin,Professional Services,Fixed,895.1,synthetic,BASE_V1
+2019-11,Finance & Admin,General & Admin,Fixed,640.78,synthetic,BASE_V1
+2019-12,Operations,Payroll,Fixed,9591.7,synthetic,BASE_V1
+2019-12,Technology,Payroll,Fixed,4463.71,synthetic,BASE_V1
+2019-12,Finance & Admin,Payroll,Fixed,4015.64,synthetic,BASE_V1
+2019-12,Technology,Software & Cloud,Semi-variable,1912.04,synthetic,BASE_V1
+2019-12,Operations,Warehouse Rent,Fixed,2550.24,synthetic,BASE_V1
+2019-12,Finance & Admin,Professional Services,Fixed,909.06,synthetic,BASE_V1
+2019-12,Finance & Admin,General & Admin,Fixed,648.28,synthetic,BASE_V1
+2020-01,Operations,Payroll,Fixed,9761.56,synthetic,BASE_V1
+2020-01,Technology,Payroll,Fixed,4617.84,synthetic,BASE_V1
+2020-01,Finance & Admin,Payroll,Fixed,4157.78,synthetic,BASE_V1
+2020-01,Technology,Software & Cloud,Semi-variable,1985.08,synthetic,BASE_V1
+2020-01,Operations,Warehouse Rent,Fixed,2658.9,synthetic,BASE_V1
+2020-01,Finance & Admin,Professional Services,Fixed,944.78,synthetic,BASE_V1
+2020-01,Finance & Admin,General & Admin,Fixed,676.76,synthetic,BASE_V1
+2020-02,Operations,Payroll,Fixed,9927.57,synthetic,BASE_V1
+2020-02,Technology,Payroll,Fixed,4701.0,synthetic,BASE_V1
+2020-02,Finance & Admin,Payroll,Fixed,4239.08,synthetic,BASE_V1
+2020-02,Technology,Software & Cloud,Semi-variable,1971.48,synthetic,BASE_V1
+2020-02,Operations,Warehouse Rent,Fixed,2752.82,synthetic,BASE_V1
+2020-02,Finance & Admin,Professional Services,Fixed,946.44,synthetic,BASE_V1
+2020-02,Finance & Admin,General & Admin,Fixed,678.94,synthetic,BASE_V1
+2020-03,Operations,Payroll,Fixed,9756.69,synthetic,BASE_V1
+2020-03,Technology,Payroll,Fixed,4699.57,synthetic,BASE_V1
+2020-03,Finance & Admin,Payroll,Fixed,4237.18,synthetic,BASE_V1
+2020-03,Technology,Software & Cloud,Semi-variable,1964.02,synthetic,BASE_V1
+2020-03,Operations,Warehouse Rent,Fixed,2747.3,synthetic,BASE_V1
+2020-03,Finance & Admin,Professional Services,Fixed,939.69,synthetic,BASE_V1
+2020-03,Finance & Admin,General & Admin,Fixed,678.45,synthetic,BASE_V1
+2020-04,Operations,Payroll,Fixed,9776.64,synthetic,BASE_V1
+2020-04,Technology,Payroll,Fixed,4758.19,synthetic,BASE_V1
+2020-04,Finance & Admin,Payroll,Fixed,4138.07,synthetic,BASE_V1
+2020-04,Technology,Software & Cloud,Semi-variable,1999.55,synthetic,BASE_V1
+2020-04,Operations,Warehouse Rent,Fixed,2757.87,synthetic,BASE_V1
+2020-04,Finance & Admin,Professional Services,Fixed,953.15,synthetic,BASE_V1
+2020-04,Finance & Admin,General & Admin,Fixed,665.8,synthetic,BASE_V1
+2020-05,Operations,Payroll,Fixed,9958.51,synthetic,BASE_V1
+2020-05,Technology,Payroll,Fixed,4618.8,synthetic,BASE_V1
+2020-05,Finance & Admin,Payroll,Fixed,4178.02,synthetic,BASE_V1
+2020-05,Technology,Software & Cloud,Semi-variable,1981.1,synthetic,BASE_V1
+2020-05,Operations,Warehouse Rent,Fixed,2732.92,synthetic,BASE_V1
+2020-05,Finance & Admin,Professional Services,Fixed,949.73,synthetic,BASE_V1
+2020-05,Finance & Admin,General & Admin,Fixed,671.95,synthetic,BASE_V1
+2020-06,Operations,Payroll,Fixed,9987.11,synthetic,BASE_V1
+2020-06,Technology,Payroll,Fixed,4706.93,synthetic,BASE_V1
+2020-06,Finance & Admin,Payroll,Fixed,4106.41,synthetic,BASE_V1
+2020-06,Technology,Software & Cloud,Semi-variable,1941.17,synthetic,BASE_V1
+2020-06,Operations,Warehouse Rent,Fixed,2717.53,synthetic,BASE_V1
+2020-06,Finance & Admin,Professional Services,Fixed,939.11,synthetic,BASE_V1
+2020-06,Finance & Admin,General & Admin,Fixed,670.4,synthetic,BASE_V1
+2020-07,Operations,Payroll,Fixed,9710.94,synthetic,BASE_V1
+2020-07,Technology,Payroll,Fixed,4689.8,synthetic,BASE_V1
+2020-07,Finance & Admin,Payroll,Fixed,4142.28,synthetic,BASE_V1
+2020-07,Technology,Software & Cloud,Semi-variable,2015.11,synthetic,BASE_V1
+2020-07,Operations,Warehouse Rent,Fixed,2672.96,synthetic,BASE_V1
+2020-07,Finance & Admin,Professional Services,Fixed,930.05,synthetic,BASE_V1
+2020-07,Finance & Admin,General & Admin,Fixed,682.43,synthetic,BASE_V1
+2020-08,Operations,Payroll,Fixed,10039.34,synthetic,BASE_V1
+2020-08,Technology,Payroll,Fixed,4593.87,synthetic,BASE_V1
+2020-08,Finance & Admin,Payroll,Fixed,4221.25,synthetic,BASE_V1
+2020-08,Technology,Software & Cloud,Semi-variable,1940.04,synthetic,BASE_V1
+2020-08,Operations,Warehouse Rent,Fixed,2703.38,synthetic,BASE_V1
+2020-08,Finance & Admin,Professional Services,Fixed,929.22,synthetic,BASE_V1
+2020-08,Finance & Admin,General & Admin,Fixed,679.94,synthetic,BASE_V1
+2020-09,Operations,Payroll,Fixed,9987.66,synthetic,BASE_V1
+2020-09,Technology,Payroll,Fixed,4750.97,synthetic,BASE_V1
+2020-09,Finance & Admin,Payroll,Fixed,4134.46,synthetic,BASE_V1
+2020-09,Technology,Software & Cloud,Semi-variable,1976.76,synthetic,BASE_V1
+2020-09,Operations,Warehouse Rent,Fixed,2662.17,synthetic,BASE_V1
+2020-09,Finance & Admin,Professional Services,Fixed,929.71,synthetic,BASE_V1
+2020-09,Finance & Admin,General & Admin,Fixed,672.47,synthetic,BASE_V1
+2020-10,Operations,Payroll,Fixed,9877.98,synthetic,BASE_V1
+2020-10,Technology,Payroll,Fixed,4663.35,synthetic,BASE_V1
+2020-10,Finance & Admin,Payroll,Fixed,4114.41,synthetic,BASE_V1
+2020-10,Technology,Software & Cloud,Semi-variable,1937.62,synthetic,BASE_V1
+2020-10,Operations,Warehouse Rent,Fixed,2657.3,synthetic,BASE_V1
+2020-10,Finance & Admin,Professional Services,Fixed,925.83,synthetic,BASE_V1
+2020-10,Finance & Admin,General & Admin,Fixed,673.71,synthetic,BASE_V1
+2020-11,Operations,Payroll,Fixed,9858.48,synthetic,BASE_V1
+2020-11,Technology,Payroll,Fixed,4753.49,synthetic,BASE_V1
+2020-11,Finance & Admin,Payroll,Fixed,4202.58,synthetic,BASE_V1
+2020-11,Technology,Software & Cloud,Semi-variable,1968.85,synthetic,BASE_V1
+2020-11,Operations,Warehouse Rent,Fixed,2751.29,synthetic,BASE_V1
+2020-11,Finance & Admin,Professional Services,Fixed,952.22,synthetic,BASE_V1
+2020-11,Finance & Admin,General & Admin,Fixed,666.06,synthetic,BASE_V1
+2020-12,Operations,Payroll,Fixed,9843.32,synthetic,BASE_V1
+2020-12,Technology,Payroll,Fixed,4748.59,synthetic,BASE_V1
+2020-12,Finance & Admin,Payroll,Fixed,4117.51,synthetic,BASE_V1
+2020-12,Technology,Software & Cloud,Semi-variable,1972.88,synthetic,BASE_V1
+2020-12,Operations,Warehouse Rent,Fixed,2680.81,synthetic,BASE_V1
+2020-12,Finance & Admin,Professional Services,Fixed,942.66,synthetic,BASE_V1
+2020-12,Finance & Admin,General & Admin,Fixed,678.77,synthetic,BASE_V1
+2021-01,Operations,Payroll,Fixed,10291.52,synthetic,BASE_V1
+2021-01,Technology,Payroll,Fixed,4961.79,synthetic,BASE_V1
+2021-01,Finance & Admin,Payroll,Fixed,4323.79,synthetic,BASE_V1
+2021-01,Technology,Software & Cloud,Semi-variable,2070.87,synthetic,BASE_V1
+2021-01,Operations,Warehouse Rent,Fixed,2828.88,synthetic,BASE_V1
+2021-01,Finance & Admin,Professional Services,Fixed,958.4,synthetic,BASE_V1
+2021-01,Finance & Admin,General & Admin,Fixed,697.48,synthetic,BASE_V1
+2021-02,Operations,Payroll,Fixed,10218.06,synthetic,BASE_V1
+2021-02,Technology,Payroll,Fixed,4952.71,synthetic,BASE_V1
+2021-02,Finance & Admin,Payroll,Fixed,4315.56,synthetic,BASE_V1
+2021-02,Technology,Software & Cloud,Semi-variable,2030.87,synthetic,BASE_V1
+2021-02,Operations,Warehouse Rent,Fixed,2860.77,synthetic,BASE_V1
+2021-02,Finance & Admin,Professional Services,Fixed,982.6,synthetic,BASE_V1
+2021-02,Finance & Admin,General & Admin,Fixed,704.59,synthetic,BASE_V1
+2021-03,Operations,Payroll,Fixed,10348.18,synthetic,BASE_V1
+2021-03,Technology,Payroll,Fixed,4872.6,synthetic,BASE_V1
+2021-03,Finance & Admin,Payroll,Fixed,4332.23,synthetic,BASE_V1
+2021-03,Technology,Software & Cloud,Semi-variable,2025.85,synthetic,BASE_V1
+2021-03,Operations,Warehouse Rent,Fixed,2801.17,synthetic,BASE_V1
+2021-03,Finance & Admin,Professional Services,Fixed,954.87,synthetic,BASE_V1
+2021-03,Finance & Admin,General & Admin,Fixed,692.64,synthetic,BASE_V1
+2021-04,Operations,Payroll,Fixed,10274.77,synthetic,BASE_V1
+2021-04,Technology,Payroll,Fixed,4870.95,synthetic,BASE_V1
+2021-04,Finance & Admin,Payroll,Fixed,4335.52,synthetic,BASE_V1
+2021-04,Technology,Software & Cloud,Semi-variable,2022.15,synthetic,BASE_V1
+2021-04,Operations,Warehouse Rent,Fixed,2777.03,synthetic,BASE_V1
+2021-04,Finance & Admin,Professional Services,Fixed,984.47,synthetic,BASE_V1
+2021-04,Finance & Admin,General & Admin,Fixed,714.86,synthetic,BASE_V1
+2021-05,Operations,Payroll,Fixed,10269.82,synthetic,BASE_V1
+2021-05,Technology,Payroll,Fixed,4846.73,synthetic,BASE_V1
+2021-05,Finance & Admin,Payroll,Fixed,4267.34,synthetic,BASE_V1
+2021-05,Technology,Software & Cloud,Semi-variable,2082.77,synthetic,BASE_V1
+2021-05,Operations,Warehouse Rent,Fixed,2866.78,synthetic,BASE_V1
+2021-05,Finance & Admin,Professional Services,Fixed,976.93,synthetic,BASE_V1
+2021-05,Finance & Admin,General & Admin,Fixed,690.42,synthetic,BASE_V1
+2021-06,Operations,Payroll,Fixed,10344.79,synthetic,BASE_V1
+2021-06,Technology,Payroll,Fixed,4784.94,synthetic,BASE_V1
+2021-06,Finance & Admin,Payroll,Fixed,4241.71,synthetic,BASE_V1
+2021-06,Technology,Software & Cloud,Semi-variable,2085.58,synthetic,BASE_V1
+2021-06,Operations,Warehouse Rent,Fixed,2788.0,synthetic,BASE_V1
+2021-06,Finance & Admin,Professional Services,Fixed,974.02,synthetic,BASE_V1
+2021-06,Finance & Admin,General & Admin,Fixed,697.87,synthetic,BASE_V1
+2021-07,Operations,Payroll,Fixed,10143.16,synthetic,BASE_V1
+2021-07,Technology,Payroll,Fixed,4801.82,synthetic,BASE_V1
+2021-07,Finance & Admin,Payroll,Fixed,4300.24,synthetic,BASE_V1
+2021-07,Technology,Software & Cloud,Semi-variable,2025.1,synthetic,BASE_V1
+2021-07,Operations,Warehouse Rent,Fixed,2774.37,synthetic,BASE_V1
+2021-07,Finance & Admin,Professional Services,Fixed,982.06,synthetic,BASE_V1
+2021-07,Finance & Admin,General & Admin,Fixed,702.43,synthetic,BASE_V1
+2021-08,Operations,Payroll,Fixed,10224.88,synthetic,BASE_V1
+2021-08,Technology,Payroll,Fixed,4772.33,synthetic,BASE_V1
+2021-08,Finance & Admin,Payroll,Fixed,4408.03,synthetic,BASE_V1
+2021-08,Technology,Software & Cloud,Semi-variable,2014.5,synthetic,BASE_V1
+2021-08,Operations,Warehouse Rent,Fixed,2815.41,synthetic,BASE_V1
+2021-08,Finance & Admin,Professional Services,Fixed,989.12,synthetic,BASE_V1
+2021-08,Finance & Admin,General & Admin,Fixed,706.22,synthetic,BASE_V1
+2021-09,Operations,Payroll,Fixed,10317.05,synthetic,BASE_V1
+2021-09,Technology,Payroll,Fixed,4845.98,synthetic,BASE_V1
+2021-09,Finance & Admin,Payroll,Fixed,4257.5,synthetic,BASE_V1
+2021-09,Technology,Software & Cloud,Semi-variable,2037.53,synthetic,BASE_V1
+2021-09,Operations,Warehouse Rent,Fixed,2839.8,synthetic,BASE_V1
+2021-09,Finance & Admin,Professional Services,Fixed,977.48,synthetic,BASE_V1
+2021-09,Finance & Admin,General & Admin,Fixed,698.29,synthetic,BASE_V1
+2021-10,Operations,Payroll,Fixed,10146.24,synthetic,BASE_V1
+2021-10,Technology,Payroll,Fixed,4820.4,synthetic,BASE_V1
+2021-10,Finance & Admin,Payroll,Fixed,4375.74,synthetic,BASE_V1
+2021-10,Technology,Software & Cloud,Semi-variable,2043.77,synthetic,BASE_V1
+2021-10,Operations,Warehouse Rent,Fixed,2798.06,synthetic,BASE_V1
+2021-10,Finance & Admin,Professional Services,Fixed,967.66,synthetic,BASE_V1
+2021-10,Finance & Admin,General & Admin,Fixed,707.16,synthetic,BASE_V1
+2021-11,Operations,Payroll,Fixed,10170.89,synthetic,BASE_V1
+2021-11,Technology,Payroll,Fixed,4846.1,synthetic,BASE_V1
+2021-11,Finance & Admin,Payroll,Fixed,4323.4,synthetic,BASE_V1
+2021-11,Technology,Software & Cloud,Semi-variable,2082.93,synthetic,BASE_V1
+2021-11,Operations,Warehouse Rent,Fixed,2790.31,synthetic,BASE_V1
+2021-11,Finance & Admin,Professional Services,Fixed,969.87,synthetic,BASE_V1
+2021-11,Finance & Admin,General & Admin,Fixed,701.66,synthetic,BASE_V1
+2021-12,Operations,Payroll,Fixed,10363.98,synthetic,BASE_V1
+2021-12,Technology,Payroll,Fixed,4830.76,synthetic,BASE_V1
+2021-12,Finance & Admin,Payroll,Fixed,4289.2,synthetic,BASE_V1
+2021-12,Technology,Software & Cloud,Semi-variable,2017.23,synthetic,BASE_V1
+2021-12,Operations,Warehouse Rent,Fixed,2844.73,synthetic,BASE_V1
+2021-12,Finance & Admin,Professional Services,Fixed,967.16,synthetic,BASE_V1
+2021-12,Finance & Admin,General & Admin,Fixed,710.04,synthetic,BASE_V1
+2022-01,Operations,Payroll,Fixed,10482.11,synthetic,BASE_V1
+2022-01,Technology,Payroll,Fixed,5010.37,synthetic,BASE_V1
+2022-01,Finance & Admin,Payroll,Fixed,4467.95,synthetic,BASE_V1
+2022-01,Technology,Software & Cloud,Semi-variable,2164.18,synthetic,BASE_V1
+2022-01,Operations,Warehouse Rent,Fixed,2880.22,synthetic,BASE_V1
+2022-01,Finance & Admin,Professional Services,Fixed,1029.51,synthetic,BASE_V1
+2022-01,Finance & Admin,General & Admin,Fixed,723.63,synthetic,BASE_V1
+2022-02,Operations,Payroll,Fixed,10686.32,synthetic,BASE_V1
+2022-02,Technology,Payroll,Fixed,5017.23,synthetic,BASE_V1
+2022-02,Finance & Admin,Payroll,Fixed,4566.93,synthetic,BASE_V1
+2022-02,Technology,Software & Cloud,Semi-variable,2136.62,synthetic,BASE_V1
+2022-02,Operations,Warehouse Rent,Fixed,2871.38,synthetic,BASE_V1
+2022-02,Finance & Admin,Professional Services,Fixed,1026.38,synthetic,BASE_V1
+2022-02,Finance & Admin,General & Admin,Fixed,737.61,synthetic,BASE_V1
+2022-03,Operations,Payroll,Fixed,10701.39,synthetic,BASE_V1
+2022-03,Technology,Payroll,Fixed,5034.96,synthetic,BASE_V1
+2022-03,Finance & Admin,Payroll,Fixed,4431.7,synthetic,BASE_V1
+2022-03,Technology,Software & Cloud,Semi-variable,2171.16,synthetic,BASE_V1
+2022-03,Operations,Warehouse Rent,Fixed,2933.45,synthetic,BASE_V1
+2022-03,Finance & Admin,Professional Services,Fixed,994.57,synthetic,BASE_V1
+2022-03,Finance & Admin,General & Admin,Fixed,722.76,synthetic,BASE_V1
+2022-04,Operations,Payroll,Fixed,10510.95,synthetic,BASE_V1
+2022-04,Technology,Payroll,Fixed,5096.13,synthetic,BASE_V1
+2022-04,Finance & Admin,Payroll,Fixed,4515.68,synthetic,BASE_V1
+2022-04,Technology,Software & Cloud,Semi-variable,2142.12,synthetic,BASE_V1
+2022-04,Operations,Warehouse Rent,Fixed,2887.15,synthetic,BASE_V1
+2022-04,Finance & Admin,Professional Services,Fixed,1030.18,synthetic,BASE_V1
+2022-04,Finance & Admin,General & Admin,Fixed,719.39,synthetic,BASE_V1
+2022-05,Operations,Payroll,Fixed,10808.35,synthetic,BASE_V1
+2022-05,Technology,Payroll,Fixed,5011.08,synthetic,BASE_V1
+2022-05,Finance & Admin,Payroll,Fixed,4473.48,synthetic,BASE_V1
+2022-05,Technology,Software & Cloud,Semi-variable,2158.04,synthetic,BASE_V1
+2022-05,Operations,Warehouse Rent,Fixed,2908.99,synthetic,BASE_V1
+2022-05,Finance & Admin,Professional Services,Fixed,1019.12,synthetic,BASE_V1
+2022-05,Finance & Admin,General & Admin,Fixed,726.96,synthetic,BASE_V1
+2022-06,Operations,Payroll,Fixed,10546.09,synthetic,BASE_V1
+2022-06,Technology,Payroll,Fixed,5051.32,synthetic,BASE_V1
+2022-06,Finance & Admin,Payroll,Fixed,4502.12,synthetic,BASE_V1
+2022-06,Technology,Software & Cloud,Semi-variable,2165.24,synthetic,BASE_V1
+2022-06,Operations,Warehouse Rent,Fixed,2934.75,synthetic,BASE_V1
+2022-06,Finance & Admin,Professional Services,Fixed,1003.34,synthetic,BASE_V1
+2022-06,Finance & Admin,General & Admin,Fixed,734.81,synthetic,BASE_V1
+2022-07,Operations,Payroll,Fixed,10569.71,synthetic,BASE_V1
+2022-07,Technology,Payroll,Fixed,5085.99,synthetic,BASE_V1
+2022-07,Finance & Admin,Payroll,Fixed,4574.62,synthetic,BASE_V1
+2022-07,Technology,Software & Cloud,Semi-variable,2126.56,synthetic,BASE_V1
+2022-07,Operations,Warehouse Rent,Fixed,2944.28,synthetic,BASE_V1
+2022-07,Finance & Admin,Professional Services,Fixed,998.01,synthetic,BASE_V1
+2022-07,Finance & Admin,General & Admin,Fixed,745.42,synthetic,BASE_V1
+2022-08,Operations,Payroll,Fixed,10676.53,synthetic,BASE_V1
+2022-08,Technology,Payroll,Fixed,4993.79,synthetic,BASE_V1
+2022-08,Finance & Admin,Payroll,Fixed,4508.76,synthetic,BASE_V1
+2022-08,Technology,Software & Cloud,Semi-variable,2139.57,synthetic,BASE_V1
+2022-08,Operations,Warehouse Rent,Fixed,2965.47,synthetic,BASE_V1
+2022-08,Finance & Admin,Professional Services,Fixed,1015.5,synthetic,BASE_V1
+2022-08,Finance & Admin,General & Admin,Fixed,724.29,synthetic,BASE_V1
+2022-09,Operations,Payroll,Fixed,10823.3,synthetic,BASE_V1
+2022-09,Technology,Payroll,Fixed,4987.01,synthetic,BASE_V1
+2022-09,Finance & Admin,Payroll,Fixed,4508.18,synthetic,BASE_V1
+2022-09,Technology,Software & Cloud,Semi-variable,2157.14,synthetic,BASE_V1
+2022-09,Operations,Warehouse Rent,Fixed,2921.01,synthetic,BASE_V1
+2022-09,Finance & Admin,Professional Services,Fixed,997.47,synthetic,BASE_V1
+2022-09,Finance & Admin,General & Admin,Fixed,734.93,synthetic,BASE_V1
+2022-10,Operations,Payroll,Fixed,10676.37,synthetic,BASE_V1
+2022-10,Technology,Payroll,Fixed,5018.99,synthetic,BASE_V1
+2022-10,Finance & Admin,Payroll,Fixed,4464.32,synthetic,BASE_V1
+2022-10,Technology,Software & Cloud,Semi-variable,2115.54,synthetic,BASE_V1
+2022-10,Operations,Warehouse Rent,Fixed,2871.31,synthetic,BASE_V1
+2022-10,Finance & Admin,Professional Services,Fixed,1022.58,synthetic,BASE_V1
+2022-10,Finance & Admin,General & Admin,Fixed,725.52,synthetic,BASE_V1
+2022-11,Operations,Payroll,Fixed,10806.27,synthetic,BASE_V1
+2022-11,Technology,Payroll,Fixed,5095.75,synthetic,BASE_V1
+2022-11,Finance & Admin,Payroll,Fixed,4585.85,synthetic,BASE_V1
+2022-11,Technology,Software & Cloud,Semi-variable,2165.96,synthetic,BASE_V1
+2022-11,Operations,Warehouse Rent,Fixed,2886.56,synthetic,BASE_V1
+2022-11,Finance & Admin,Professional Services,Fixed,1031.62,synthetic,BASE_V1
+2022-11,Finance & Admin,General & Admin,Fixed,742.05,synthetic,BASE_V1
+2022-12,Operations,Payroll,Fixed,10473.13,synthetic,BASE_V1
+2022-12,Technology,Payroll,Fixed,4990.29,synthetic,BASE_V1
+2022-12,Finance & Admin,Payroll,Fixed,4525.71,synthetic,BASE_V1
+2022-12,Technology,Software & Cloud,Semi-variable,2176.37,synthetic,BASE_V1
+2022-12,Operations,Warehouse Rent,Fixed,2866.62,synthetic,BASE_V1
+2022-12,Finance & Admin,Professional Services,Fixed,1009.96,synthetic,BASE_V1
+2022-12,Finance & Admin,General & Admin,Fixed,718.29,synthetic,BASE_V1
+2023-01,Operations,Payroll,Fixed,11147.79,synthetic,BASE_V1
+2023-01,Technology,Payroll,Fixed,5279.46,synthetic,BASE_V1
+2023-01,Finance & Admin,Payroll,Fixed,4703.59,synthetic,BASE_V1
+2023-01,Technology,Software & Cloud,Semi-variable,2229.79,synthetic,BASE_V1
+2023-01,Operations,Warehouse Rent,Fixed,3025.97,synthetic,BASE_V1
+2023-01,Finance & Admin,Professional Services,Fixed,1062.86,synthetic,BASE_V1
+2023-01,Finance & Admin,General & Admin,Fixed,767.7,synthetic,BASE_V1
+2023-02,Operations,Payroll,Fixed,11068.18,synthetic,BASE_V1
+2023-02,Technology,Payroll,Fixed,5358.74,synthetic,BASE_V1
+2023-02,Finance & Admin,Payroll,Fixed,4718.58,synthetic,BASE_V1
+2023-02,Technology,Software & Cloud,Semi-variable,2246.55,synthetic,BASE_V1
+2023-02,Operations,Warehouse Rent,Fixed,3071.24,synthetic,BASE_V1
+2023-02,Finance & Admin,Professional Services,Fixed,1068.67,synthetic,BASE_V1
+2023-02,Finance & Admin,General & Admin,Fixed,774.08,synthetic,BASE_V1
+2023-03,Operations,Payroll,Fixed,10992.73,synthetic,BASE_V1
+2023-03,Technology,Payroll,Fixed,5292.37,synthetic,BASE_V1
+2023-03,Finance & Admin,Payroll,Fixed,4646.67,synthetic,BASE_V1
+2023-03,Technology,Software & Cloud,Semi-variable,2240.37,synthetic,BASE_V1
+2023-03,Operations,Warehouse Rent,Fixed,3004.37,synthetic,BASE_V1
+2023-03,Finance & Admin,Professional Services,Fixed,1034.73,synthetic,BASE_V1
+2023-03,Finance & Admin,General & Admin,Fixed,763.38,synthetic,BASE_V1
+2023-04,Operations,Payroll,Fixed,11123.52,synthetic,BASE_V1
+2023-04,Technology,Payroll,Fixed,5331.25,synthetic,BASE_V1
+2023-04,Finance & Admin,Payroll,Fixed,4650.94,synthetic,BASE_V1
+2023-04,Technology,Software & Cloud,Semi-variable,2244.6,synthetic,BASE_V1
+2023-04,Operations,Warehouse Rent,Fixed,3017.96,synthetic,BASE_V1
+2023-04,Finance & Admin,Professional Services,Fixed,1047.22,synthetic,BASE_V1
+2023-04,Finance & Admin,General & Admin,Fixed,762.01,synthetic,BASE_V1
+2023-05,Operations,Payroll,Fixed,11281.96,synthetic,BASE_V1
+2023-05,Technology,Payroll,Fixed,5202.93,synthetic,BASE_V1
+2023-05,Finance & Admin,Payroll,Fixed,4678.56,synthetic,BASE_V1
+2023-05,Technology,Software & Cloud,Semi-variable,2247.12,synthetic,BASE_V1
+2023-05,Operations,Warehouse Rent,Fixed,3005.4,synthetic,BASE_V1
+2023-05,Finance & Admin,Professional Services,Fixed,1057.55,synthetic,BASE_V1
+2023-05,Finance & Admin,General & Admin,Fixed,759.69,synthetic,BASE_V1
+2023-06,Operations,Payroll,Fixed,10955.01,synthetic,BASE_V1
+2023-06,Technology,Payroll,Fixed,5200.9,synthetic,BASE_V1
+2023-06,Finance & Admin,Payroll,Fixed,4620.82,synthetic,BASE_V1
+2023-06,Technology,Software & Cloud,Semi-variable,2200.52,synthetic,BASE_V1
+2023-06,Operations,Warehouse Rent,Fixed,3070.68,synthetic,BASE_V1
+2023-06,Finance & Admin,Professional Services,Fixed,1042.08,synthetic,BASE_V1
+2023-06,Finance & Admin,General & Admin,Fixed,762.14,synthetic,BASE_V1
+2023-07,Operations,Payroll,Fixed,11121.73,synthetic,BASE_V1
+2023-07,Technology,Payroll,Fixed,5350.37,synthetic,BASE_V1
+2023-07,Finance & Admin,Payroll,Fixed,4763.46,synthetic,BASE_V1
+2023-07,Technology,Software & Cloud,Semi-variable,2231.71,synthetic,BASE_V1
+2023-07,Operations,Warehouse Rent,Fixed,3053.67,synthetic,BASE_V1
+2023-07,Finance & Admin,Professional Services,Fixed,1032.99,synthetic,BASE_V1
+2023-07,Finance & Admin,General & Admin,Fixed,750.56,synthetic,BASE_V1
+2023-08,Operations,Payroll,Fixed,11007.16,synthetic,BASE_V1
+2023-08,Technology,Payroll,Fixed,5338.39,synthetic,BASE_V1
+2023-08,Finance & Admin,Payroll,Fixed,4729.62,synthetic,BASE_V1
+2023-08,Technology,Software & Cloud,Semi-variable,2189.21,synthetic,BASE_V1
+2023-08,Operations,Warehouse Rent,Fixed,3068.69,synthetic,BASE_V1
+2023-08,Finance & Admin,Professional Services,Fixed,1048.7,synthetic,BASE_V1
+2023-08,Finance & Admin,General & Admin,Fixed,772.43,synthetic,BASE_V1
+2023-09,Operations,Payroll,Fixed,11002.04,synthetic,BASE_V1
+2023-09,Technology,Payroll,Fixed,5314.65,synthetic,BASE_V1
+2023-09,Finance & Admin,Payroll,Fixed,4598.83,synthetic,BASE_V1
+2023-09,Technology,Software & Cloud,Semi-variable,2231.27,synthetic,BASE_V1
+2023-09,Operations,Warehouse Rent,Fixed,3088.6,synthetic,BASE_V1
+2023-09,Finance & Admin,Professional Services,Fixed,1065.21,synthetic,BASE_V1
+2023-09,Finance & Admin,General & Admin,Fixed,763.78,synthetic,BASE_V1
+2023-10,Operations,Payroll,Fixed,11013.49,synthetic,BASE_V1
+2023-10,Technology,Payroll,Fixed,5282.17,synthetic,BASE_V1
+2023-10,Finance & Admin,Payroll,Fixed,4634.06,synthetic,BASE_V1
+2023-10,Technology,Software & Cloud,Semi-variable,2190.28,synthetic,BASE_V1
+2023-10,Operations,Warehouse Rent,Fixed,3025.53,synthetic,BASE_V1
+2023-10,Finance & Admin,Professional Services,Fixed,1049.48,synthetic,BASE_V1
+2023-10,Finance & Admin,General & Admin,Fixed,751.06,synthetic,BASE_V1
+2023-11,Operations,Payroll,Fixed,10964.13,synthetic,BASE_V1
+2023-11,Technology,Payroll,Fixed,5357.7,synthetic,BASE_V1
+2023-11,Finance & Admin,Payroll,Fixed,4648.66,synthetic,BASE_V1
+2023-11,Technology,Software & Cloud,Semi-variable,2251.56,synthetic,BASE_V1
+2023-11,Operations,Warehouse Rent,Fixed,3074.73,synthetic,BASE_V1
+2023-11,Finance & Admin,Professional Services,Fixed,1039.72,synthetic,BASE_V1
+2023-11,Finance & Admin,General & Admin,Fixed,745.8,synthetic,BASE_V1
+2023-12,Operations,Payroll,Fixed,11057.68,synthetic,BASE_V1
+2023-12,Technology,Payroll,Fixed,5369.64,synthetic,BASE_V1
+2023-12,Finance & Admin,Payroll,Fixed,4652.88,synthetic,BASE_V1
+2023-12,Technology,Software & Cloud,Semi-variable,2245.88,synthetic,BASE_V1
+2023-12,Operations,Warehouse Rent,Fixed,3056.95,synthetic,BASE_V1
+2023-12,Finance & Admin,Professional Services,Fixed,1053.39,synthetic,BASE_V1
+2023-12,Finance & Admin,General & Admin,Fixed,767.96,synthetic,BASE_V1
+2024-01,Operations,Payroll,Fixed,11478.01,synthetic,BASE_V1
+2024-01,Technology,Payroll,Fixed,5483.3,synthetic,BASE_V1
+2024-01,Finance & Admin,Payroll,Fixed,4963.48,synthetic,BASE_V1
+2024-01,Technology,Software & Cloud,Semi-variable,2335.86,synthetic,BASE_V1
+2024-01,Operations,Warehouse Rent,Fixed,3161.56,synthetic,BASE_V1
+2024-01,Finance & Admin,Professional Services,Fixed,1112.64,synthetic,BASE_V1
+2024-01,Finance & Admin,General & Admin,Fixed,777.35,synthetic,BASE_V1

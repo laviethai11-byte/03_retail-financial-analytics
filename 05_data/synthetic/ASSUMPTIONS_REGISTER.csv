@@ -1,0 +1,21 @@
+assumption,value,explanation
+Sales eligibility,Complete / Shipped / Processing,"Author historical status convention; analytical sales, not audited recognized revenue"
+Sales date,orders.created_at,Cohort date for sales analysis; order item timestamp avoided
+COGS,inventory_items.cost via inventory_item_id,Observed source cost; same eligibility as sales
+Returns,Returned excluded from analytical sales,Return rate denominator Complete + Returned; no double subtraction
+Outbound fulfillment,3.50 + 0.50 per extra item,Synthetic shipping before deterministic 0.92–1.08 multiplier
+Pick & pack,1.20 + 0.18 per extra item,Synthetic per order
+Packaging,0.45 + 0.12 per extra item,Synthetic per order
+Return handling,2.25 + 0.30 per extra returned item,Synthetic only for Returned; outbound shipping unknown
+Payment fees,2.5% of eligible sales + 0.30 per eligible order,"Synthetic, no fee modeled on Returned/Cancelled"
+Marketing annual envelope,12% of previous-year eligible sales; 2019 seed 5000/month,"Synthetic planning spend, not actual channel attribution"
+Marketing seasonality,Nov/Dec 1.30; Jan/Feb 0.85; others 1.00,Synthetic campaign calendar
+Marketing channel split,"Search 38%, Paid Social 30%, Affiliate 18%, Email 9%, Organic Content 5%","Synthetic, independent of users.traffic_source"
+Operating expenses,2019 baseline account rates; 4% annual escalation,Synthetic monthly overheads
+Budget sales,Previous year same month × 1.08,Retrospective synthetic planning proxy; 2019 uses full-year 2019 mean (look-ahead) and must not be presented as ex-ante budget
+Budget costs,COGS 49%; fulfillment 7.5%; payment 2.8%; marketing/OpEx separate,"Synthetic target ratios, not accounting actuals"
+Currency,USD assumed,Source does not explicitly specify accounting currency in CSV; confirm with source docs
+Dates,Full source order-created calendar,Partial first/last periods must be flagged
+Data origins,source-derived vs synthetic,All 5 generated expense/budget tables are synthetic
+Allocation,Monthly marketing and OpEx not allocated to order/product,Only consolidated P&L; no unsupported product-level net margin
+Reproducibility,Random seed 20261016,Rerun build_cost_tables.py against identical source files

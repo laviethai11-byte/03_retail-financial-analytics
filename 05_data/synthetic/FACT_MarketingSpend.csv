@@ -1,0 +1,306 @@
+reporting_month,channel,campaign,marketing_spend,allocation_method,data_origin,scenario_id
+2019-01,Search,Always-on,1713.4,calendar_planning_not_attributed,synthetic,BASE_V1
+2019-01,Paid Social,Always-on,1369.65,calendar_planning_not_attributed,synthetic,BASE_V1
+2019-01,Affiliate,Always-on,719.52,calendar_planning_not_attributed,synthetic,BASE_V1
+2019-01,Email,CRM Retention,359.25,calendar_planning_not_attributed,synthetic,BASE_V1
+2019-01,Organic Content,Always-on,222.87,calendar_planning_not_attributed,synthetic,BASE_V1
+2019-02,Search,Always-on,1639.94,calendar_planning_not_attributed,synthetic,BASE_V1
+2019-02,Paid Social,Always-on,1320.68,calendar_planning_not_attributed,synthetic,BASE_V1
+2019-02,Affiliate,Always-on,754.48,calendar_planning_not_attributed,synthetic,BASE_V1
+2019-02,Email,CRM Retention,354.6,calendar_planning_not_attributed,synthetic,BASE_V1
+2019-02,Organic Content,Always-on,222.35,calendar_planning_not_attributed,synthetic,BASE_V1
+2019-03,Search,Always-on,1865.77,calendar_planning_not_attributed,synthetic,BASE_V1
+2019-03,Paid Social,Always-on,1533.84,calendar_planning_not_attributed,synthetic,BASE_V1
+2019-03,Affiliate,Always-on,945.7,calendar_planning_not_attributed,synthetic,BASE_V1
+2019-03,Email,CRM Retention,434.87,calendar_planning_not_attributed,synthetic,BASE_V1
+2019-03,Organic Content,Always-on,265.27,calendar_planning_not_attributed,synthetic,BASE_V1
+2019-04,Search,Always-on,1818.11,calendar_planning_not_attributed,synthetic,BASE_V1
+2019-04,Paid Social,Always-on,1388.92,calendar_planning_not_attributed,synthetic,BASE_V1
+2019-04,Affiliate,Always-on,842.65,calendar_planning_not_attributed,synthetic,BASE_V1
+2019-04,Email,CRM Retention,472.81,calendar_planning_not_attributed,synthetic,BASE_V1
+2019-04,Organic Content,Always-on,232.77,calendar_planning_not_attributed,synthetic,BASE_V1
+2019-05,Search,Always-on,2031.3,calendar_planning_not_attributed,synthetic,BASE_V1
+2019-05,Paid Social,Always-on,1394.82,calendar_planning_not_attributed,synthetic,BASE_V1
+2019-05,Affiliate,Always-on,871.5,calendar_planning_not_attributed,synthetic,BASE_V1
+2019-05,Email,CRM Retention,469.23,calendar_planning_not_attributed,synthetic,BASE_V1
+2019-05,Organic Content,Always-on,238.22,calendar_planning_not_attributed,synthetic,BASE_V1
+2019-06,Search,Always-on,1762.18,calendar_planning_not_attributed,synthetic,BASE_V1
+2019-06,Paid Social,Always-on,1450.64,calendar_planning_not_attributed,synthetic,BASE_V1
+2019-06,Affiliate,Always-on,834.19,calendar_planning_not_attributed,synthetic,BASE_V1
+2019-06,Email,CRM Retention,446.49,calendar_planning_not_attributed,synthetic,BASE_V1
+2019-06,Organic Content,Always-on,241.45,calendar_planning_not_attributed,synthetic,BASE_V1
+2019-07,Search,Always-on,1883.55,calendar_planning_not_attributed,synthetic,BASE_V1
+2019-07,Paid Social,Always-on,1493.52,calendar_planning_not_attributed,synthetic,BASE_V1
+2019-07,Affiliate,Always-on,907.3,calendar_planning_not_attributed,synthetic,BASE_V1
+2019-07,Email,CRM Retention,451.94,calendar_planning_not_attributed,synthetic,BASE_V1
+2019-07,Organic Content,Always-on,240.49,calendar_planning_not_attributed,synthetic,BASE_V1
+2019-08,Search,Always-on,1804.42,calendar_planning_not_attributed,synthetic,BASE_V1
+2019-08,Paid Social,Always-on,1581.25,calendar_planning_not_attributed,synthetic,BASE_V1
+2019-08,Affiliate,Always-on,946.03,calendar_planning_not_attributed,synthetic,BASE_V1
+2019-08,Email,CRM Retention,435.75,calendar_planning_not_attributed,synthetic,BASE_V1
+2019-08,Organic Content,Always-on,240.51,calendar_planning_not_attributed,synthetic,BASE_V1
+2019-09,Search,Always-on,2004.25,calendar_planning_not_attributed,synthetic,BASE_V1
+2019-09,Paid Social,Always-on,1404.05,calendar_planning_not_attributed,synthetic,BASE_V1
+2019-09,Affiliate,Always-on,852.54,calendar_planning_not_attributed,synthetic,BASE_V1
+2019-09,Email,CRM Retention,472.79,calendar_planning_not_attributed,synthetic,BASE_V1
+2019-09,Organic Content,Always-on,236.66,calendar_planning_not_attributed,synthetic,BASE_V1
+2019-10,Search,Always-on,2037.85,calendar_planning_not_attributed,synthetic,BASE_V1
+2019-10,Paid Social,Always-on,1613.37,calendar_planning_not_attributed,synthetic,BASE_V1
+2019-10,Affiliate,Always-on,926.74,calendar_planning_not_attributed,synthetic,BASE_V1
+2019-10,Email,CRM Retention,480.58,calendar_planning_not_attributed,synthetic,BASE_V1
+2019-10,Organic Content,Always-on,231.58,calendar_planning_not_attributed,synthetic,BASE_V1
+2019-11,Search,Always-on,2600.82,calendar_planning_not_attributed,synthetic,BASE_V1
+2019-11,Paid Social,Always-on,1804.5,calendar_planning_not_attributed,synthetic,BASE_V1
+2019-11,Affiliate,Always-on,1211.85,calendar_planning_not_attributed,synthetic,BASE_V1
+2019-11,Email,CRM Retention,614.14,calendar_planning_not_attributed,synthetic,BASE_V1
+2019-11,Organic Content,Always-on,325.0,calendar_planning_not_attributed,synthetic,BASE_V1
+2019-12,Search,Always-on,2282.06,calendar_planning_not_attributed,synthetic,BASE_V1
+2019-12,Paid Social,Always-on,2032.88,calendar_planning_not_attributed,synthetic,BASE_V1
+2019-12,Affiliate,Always-on,1138.59,calendar_planning_not_attributed,synthetic,BASE_V1
+2019-12,Email,CRM Retention,554.14,calendar_planning_not_attributed,synthetic,BASE_V1
+2019-12,Organic Content,Always-on,344.58,calendar_planning_not_attributed,synthetic,BASE_V1
+2020-01,Search,Always-on,514.42,calendar_planning_not_attributed,synthetic,BASE_V1
+2020-01,Paid Social,Always-on,410.91,calendar_planning_not_attributed,synthetic,BASE_V1
+2020-01,Affiliate,Always-on,270.54,calendar_planning_not_attributed,synthetic,BASE_V1
+2020-01,Email,CRM Retention,127.57,calendar_planning_not_attributed,synthetic,BASE_V1
+2020-01,Organic Content,Always-on,66.37,calendar_planning_not_attributed,synthetic,BASE_V1
+2020-02,Search,Always-on,498.04,calendar_planning_not_attributed,synthetic,BASE_V1
+2020-02,Paid Social,Always-on,402.26,calendar_planning_not_attributed,synthetic,BASE_V1
+2020-02,Affiliate,Always-on,243.8,calendar_planning_not_attributed,synthetic,BASE_V1
+2020-02,Email,CRM Retention,126.77,calendar_planning_not_attributed,synthetic,BASE_V1
+2020-02,Organic Content,Always-on,69.34,calendar_planning_not_attributed,synthetic,BASE_V1
+2020-03,Search,Always-on,664.62,calendar_planning_not_attributed,synthetic,BASE_V1
+2020-03,Paid Social,Always-on,507.1,calendar_planning_not_attributed,synthetic,BASE_V1
+2020-03,Affiliate,Always-on,317.82,calendar_planning_not_attributed,synthetic,BASE_V1
+2020-03,Email,CRM Retention,157.14,calendar_planning_not_attributed,synthetic,BASE_V1
+2020-03,Organic Content,Always-on,84.47,calendar_planning_not_attributed,synthetic,BASE_V1
+2020-04,Search,Always-on,584.77,calendar_planning_not_attributed,synthetic,BASE_V1
+2020-04,Paid Social,Always-on,510.55,calendar_planning_not_attributed,synthetic,BASE_V1
+2020-04,Affiliate,Always-on,296.17,calendar_planning_not_attributed,synthetic,BASE_V1
+2020-04,Email,CRM Retention,144.14,calendar_planning_not_attributed,synthetic,BASE_V1
+2020-04,Organic Content,Always-on,85.56,calendar_planning_not_attributed,synthetic,BASE_V1
+2020-05,Search,Always-on,602.29,calendar_planning_not_attributed,synthetic,BASE_V1
+2020-05,Paid Social,Always-on,535.24,calendar_planning_not_attributed,synthetic,BASE_V1
+2020-05,Affiliate,Always-on,301.15,calendar_planning_not_attributed,synthetic,BASE_V1
+2020-05,Email,CRM Retention,139.05,calendar_planning_not_attributed,synthetic,BASE_V1
+2020-05,Organic Content,Always-on,80.47,calendar_planning_not_attributed,synthetic,BASE_V1
+2020-06,Search,Always-on,673.6,calendar_planning_not_attributed,synthetic,BASE_V1
+2020-06,Paid Social,Always-on,514.35,calendar_planning_not_attributed,synthetic,BASE_V1
+2020-06,Affiliate,Always-on,294.35,calendar_planning_not_attributed,synthetic,BASE_V1
+2020-06,Email,CRM Retention,157.3,calendar_planning_not_attributed,synthetic,BASE_V1
+2020-06,Organic Content,Always-on,77.03,calendar_planning_not_attributed,synthetic,BASE_V1
+2020-07,Search,Always-on,641.77,calendar_planning_not_attributed,synthetic,BASE_V1
+2020-07,Paid Social,Always-on,465.6,calendar_planning_not_attributed,synthetic,BASE_V1
+2020-07,Affiliate,Always-on,321.51,calendar_planning_not_attributed,synthetic,BASE_V1
+2020-07,Email,CRM Retention,141.24,calendar_planning_not_attributed,synthetic,BASE_V1
+2020-07,Organic Content,Always-on,84.81,calendar_planning_not_attributed,synthetic,BASE_V1
+2020-08,Search,Always-on,659.89,calendar_planning_not_attributed,synthetic,BASE_V1
+2020-08,Paid Social,Always-on,488.3,calendar_planning_not_attributed,synthetic,BASE_V1
+2020-08,Affiliate,Always-on,301.58,calendar_planning_not_attributed,synthetic,BASE_V1
+2020-08,Email,CRM Retention,150.62,calendar_planning_not_attributed,synthetic,BASE_V1
+2020-08,Organic Content,Always-on,79.91,calendar_planning_not_attributed,synthetic,BASE_V1
+2020-09,Search,Always-on,586.67,calendar_planning_not_attributed,synthetic,BASE_V1
+2020-09,Paid Social,Always-on,483.52,calendar_planning_not_attributed,synthetic,BASE_V1
+2020-09,Affiliate,Always-on,296.21,calendar_planning_not_attributed,synthetic,BASE_V1
+2020-09,Email,CRM Retention,152.72,calendar_planning_not_attributed,synthetic,BASE_V1
+2020-09,Organic Content,Always-on,78.49,calendar_planning_not_attributed,synthetic,BASE_V1
+2020-10,Search,Always-on,649.77,calendar_planning_not_attributed,synthetic,BASE_V1
+2020-10,Paid Social,Always-on,493.59,calendar_planning_not_attributed,synthetic,BASE_V1
+2020-10,Affiliate,Always-on,296.21,calendar_planning_not_attributed,synthetic,BASE_V1
+2020-10,Email,CRM Retention,145.34,calendar_planning_not_attributed,synthetic,BASE_V1
+2020-10,Organic Content,Always-on,85.34,calendar_planning_not_attributed,synthetic,BASE_V1
+2020-11,Search,Always-on,855.65,calendar_planning_not_attributed,synthetic,BASE_V1
+2020-11,Paid Social,Always-on,659.84,calendar_planning_not_attributed,synthetic,BASE_V1
+2020-11,Affiliate,Always-on,359.97,calendar_planning_not_attributed,synthetic,BASE_V1
+2020-11,Email,CRM Retention,192.02,calendar_planning_not_attributed,synthetic,BASE_V1
+2020-11,Organic Content,Always-on,110.88,calendar_planning_not_attributed,synthetic,BASE_V1
+2020-12,Search,Always-on,818.72,calendar_planning_not_attributed,synthetic,BASE_V1
+2020-12,Paid Social,Always-on,650.39,calendar_planning_not_attributed,synthetic,BASE_V1
+2020-12,Affiliate,Always-on,399.2,calendar_planning_not_attributed,synthetic,BASE_V1
+2020-12,Email,CRM Retention,179.24,calendar_planning_not_attributed,synthetic,BASE_V1
+2020-12,Organic Content,Always-on,100.93,calendar_planning_not_attributed,synthetic,BASE_V1
+2021-01,Search,Always-on,1892.23,calendar_planning_not_attributed,synthetic,BASE_V1
+2021-01,Paid Social,Always-on,1437.88,calendar_planning_not_attributed,synthetic,BASE_V1
+2021-01,Affiliate,Always-on,853.74,calendar_planning_not_attributed,synthetic,BASE_V1
+2021-01,Email,CRM Retention,408.69,calendar_planning_not_attributed,synthetic,BASE_V1
+2021-01,Organic Content,Always-on,258.08,calendar_planning_not_attributed,synthetic,BASE_V1
+2021-02,Search,Always-on,1726.92,calendar_planning_not_attributed,synthetic,BASE_V1
+2021-02,Paid Social,Always-on,1495.07,calendar_planning_not_attributed,synthetic,BASE_V1
+2021-02,Affiliate,Always-on,811.87,calendar_planning_not_attributed,synthetic,BASE_V1
+2021-02,Email,CRM Retention,420.41,calendar_planning_not_attributed,synthetic,BASE_V1
+2021-02,Organic Content,Always-on,234.42,calendar_planning_not_attributed,synthetic,BASE_V1
+2021-03,Search,Always-on,2169.83,calendar_planning_not_attributed,synthetic,BASE_V1
+2021-03,Paid Social,Always-on,1749.13,calendar_planning_not_attributed,synthetic,BASE_V1
+2021-03,Affiliate,Always-on,1038.86,calendar_planning_not_attributed,synthetic,BASE_V1
+2021-03,Email,CRM Retention,525.4,calendar_planning_not_attributed,synthetic,BASE_V1
+2021-03,Organic Content,Always-on,262.72,calendar_planning_not_attributed,synthetic,BASE_V1
+2021-04,Search,Always-on,2110.89,calendar_planning_not_attributed,synthetic,BASE_V1
+2021-04,Paid Social,Always-on,1606.53,calendar_planning_not_attributed,synthetic,BASE_V1
+2021-04,Affiliate,Always-on,967.16,calendar_planning_not_attributed,synthetic,BASE_V1
+2021-04,Email,CRM Retention,469.68,calendar_planning_not_attributed,synthetic,BASE_V1
+2021-04,Organic Content,Always-on,292.96,calendar_planning_not_attributed,synthetic,BASE_V1
+2021-05,Search,Always-on,1990.99,calendar_planning_not_attributed,synthetic,BASE_V1
+2021-05,Paid Social,Always-on,1788.53,calendar_planning_not_attributed,synthetic,BASE_V1
+2021-05,Affiliate,Always-on,1001.88,calendar_planning_not_attributed,synthetic,BASE_V1
+2021-05,Email,CRM Retention,545.28,calendar_planning_not_attributed,synthetic,BASE_V1
+2021-05,Organic Content,Always-on,294.85,calendar_planning_not_attributed,synthetic,BASE_V1
+2021-06,Search,Always-on,2138.73,calendar_planning_not_attributed,synthetic,BASE_V1
+2021-06,Paid Social,Always-on,1630.36,calendar_planning_not_attributed,synthetic,BASE_V1
+2021-06,Affiliate,Always-on,1025.03,calendar_planning_not_attributed,synthetic,BASE_V1
+2021-06,Email,CRM Retention,542.14,calendar_planning_not_attributed,synthetic,BASE_V1
+2021-06,Organic Content,Always-on,279.13,calendar_planning_not_attributed,synthetic,BASE_V1
+2021-07,Search,Always-on,2052.35,calendar_planning_not_attributed,synthetic,BASE_V1
+2021-07,Paid Social,Always-on,1807.2,calendar_planning_not_attributed,synthetic,BASE_V1
+2021-07,Affiliate,Always-on,1008.13,calendar_planning_not_attributed,synthetic,BASE_V1
+2021-07,Email,CRM Retention,483.33,calendar_planning_not_attributed,synthetic,BASE_V1
+2021-07,Organic Content,Always-on,302.66,calendar_planning_not_attributed,synthetic,BASE_V1
+2021-08,Search,Always-on,2102.08,calendar_planning_not_attributed,synthetic,BASE_V1
+2021-08,Paid Social,Always-on,1647.08,calendar_planning_not_attributed,synthetic,BASE_V1
+2021-08,Affiliate,Always-on,1054.24,calendar_planning_not_attributed,synthetic,BASE_V1
+2021-08,Email,CRM Retention,475.13,calendar_planning_not_attributed,synthetic,BASE_V1
+2021-08,Organic Content,Always-on,292.77,calendar_planning_not_attributed,synthetic,BASE_V1
+2021-09,Search,Always-on,1972.51,calendar_planning_not_attributed,synthetic,BASE_V1
+2021-09,Paid Social,Always-on,1713.94,calendar_planning_not_attributed,synthetic,BASE_V1
+2021-09,Affiliate,Always-on,1056.76,calendar_planning_not_attributed,synthetic,BASE_V1
+2021-09,Email,CRM Retention,488.9,calendar_planning_not_attributed,synthetic,BASE_V1
+2021-09,Organic Content,Always-on,263.37,calendar_planning_not_attributed,synthetic,BASE_V1
+2021-10,Search,Always-on,2151.94,calendar_planning_not_attributed,synthetic,BASE_V1
+2021-10,Paid Social,Always-on,1642.61,calendar_planning_not_attributed,synthetic,BASE_V1
+2021-10,Affiliate,Always-on,1091.24,calendar_planning_not_attributed,synthetic,BASE_V1
+2021-10,Email,CRM Retention,490.02,calendar_planning_not_attributed,synthetic,BASE_V1
+2021-10,Organic Content,Always-on,290.37,calendar_planning_not_attributed,synthetic,BASE_V1
+2021-11,Search,Always-on,2964.79,calendar_planning_not_attributed,synthetic,BASE_V1
+2021-11,Paid Social,Always-on,2247.71,calendar_planning_not_attributed,synthetic,BASE_V1
+2021-11,Affiliate,Always-on,1306.11,calendar_planning_not_attributed,synthetic,BASE_V1
+2021-11,Email,CRM Retention,629.26,calendar_planning_not_attributed,synthetic,BASE_V1
+2021-11,Organic Content,Always-on,356.19,calendar_planning_not_attributed,synthetic,BASE_V1
+2021-12,Search,Always-on,2727.65,calendar_planning_not_attributed,synthetic,BASE_V1
+2021-12,Paid Social,Always-on,2201.46,calendar_planning_not_attributed,synthetic,BASE_V1
+2021-12,Affiliate,Always-on,1383.25,calendar_planning_not_attributed,synthetic,BASE_V1
+2021-12,Email,CRM Retention,674.4,calendar_planning_not_attributed,synthetic,BASE_V1
+2021-12,Organic Content,Always-on,350.08,calendar_planning_not_attributed,synthetic,BASE_V1
+2022-01,Search,Always-on,3728.33,calendar_planning_not_attributed,synthetic,BASE_V1
+2022-01,Paid Social,Always-on,2683.49,calendar_planning_not_attributed,synthetic,BASE_V1
+2022-01,Affiliate,Always-on,1630.66,calendar_planning_not_attributed,synthetic,BASE_V1
+2022-01,Email,CRM Retention,769.0,calendar_planning_not_attributed,synthetic,BASE_V1
+2022-01,Organic Content,Always-on,438.36,calendar_planning_not_attributed,synthetic,BASE_V1
+2022-02,Search,Always-on,3332.82,calendar_planning_not_attributed,synthetic,BASE_V1
+2022-02,Paid Social,Always-on,2934.41,calendar_planning_not_attributed,synthetic,BASE_V1
+2022-02,Affiliate,Always-on,1627.27,calendar_planning_not_attributed,synthetic,BASE_V1
+2022-02,Email,CRM Retention,872.33,calendar_planning_not_attributed,synthetic,BASE_V1
+2022-02,Organic Content,Always-on,498.6,calendar_planning_not_attributed,synthetic,BASE_V1
+2022-03,Search,Always-on,4047.76,calendar_planning_not_attributed,synthetic,BASE_V1
+2022-03,Paid Social,Always-on,3237.99,calendar_planning_not_attributed,synthetic,BASE_V1
+2022-03,Affiliate,Always-on,2059.88,calendar_planning_not_attributed,synthetic,BASE_V1
+2022-03,Email,CRM Retention,974.55,calendar_planning_not_attributed,synthetic,BASE_V1
+2022-03,Organic Content,Always-on,525.39,calendar_planning_not_attributed,synthetic,BASE_V1
+2022-04,Search,Always-on,4102.41,calendar_planning_not_attributed,synthetic,BASE_V1
+2022-04,Paid Social,Always-on,3468.23,calendar_planning_not_attributed,synthetic,BASE_V1
+2022-04,Affiliate,Always-on,2115.93,calendar_planning_not_attributed,synthetic,BASE_V1
+2022-04,Email,CRM Retention,973.15,calendar_planning_not_attributed,synthetic,BASE_V1
+2022-04,Organic Content,Always-on,582.27,calendar_planning_not_attributed,synthetic,BASE_V1
+2022-05,Search,Always-on,3991.1,calendar_planning_not_attributed,synthetic,BASE_V1
+2022-05,Paid Social,Always-on,3216.29,calendar_planning_not_attributed,synthetic,BASE_V1
+2022-05,Affiliate,Always-on,1956.44,calendar_planning_not_attributed,synthetic,BASE_V1
+2022-05,Email,CRM Retention,1018.65,calendar_planning_not_attributed,synthetic,BASE_V1
+2022-05,Organic Content,Always-on,557.16,calendar_planning_not_attributed,synthetic,BASE_V1
+2022-06,Search,Always-on,3868.11,calendar_planning_not_attributed,synthetic,BASE_V1
+2022-06,Paid Social,Always-on,3143.05,calendar_planning_not_attributed,synthetic,BASE_V1
+2022-06,Affiliate,Always-on,2105.05,calendar_planning_not_attributed,synthetic,BASE_V1
+2022-06,Email,CRM Retention,930.63,calendar_planning_not_attributed,synthetic,BASE_V1
+2022-06,Organic Content,Always-on,551.57,calendar_planning_not_attributed,synthetic,BASE_V1
+2022-07,Search,Always-on,4137.74,calendar_planning_not_attributed,synthetic,BASE_V1
+2022-07,Paid Social,Always-on,3415.92,calendar_planning_not_attributed,synthetic,BASE_V1
+2022-07,Affiliate,Always-on,1868.06,calendar_planning_not_attributed,synthetic,BASE_V1
+2022-07,Email,CRM Retention,1038.35,calendar_planning_not_attributed,synthetic,BASE_V1
+2022-07,Organic Content,Always-on,521.53,calendar_planning_not_attributed,synthetic,BASE_V1
+2022-08,Search,Always-on,4232.02,calendar_planning_not_attributed,synthetic,BASE_V1
+2022-08,Paid Social,Always-on,3175.36,calendar_planning_not_attributed,synthetic,BASE_V1
+2022-08,Affiliate,Always-on,2003.43,calendar_planning_not_attributed,synthetic,BASE_V1
+2022-08,Email,CRM Retention,994.76,calendar_planning_not_attributed,synthetic,BASE_V1
+2022-08,Organic Content,Always-on,559.36,calendar_planning_not_attributed,synthetic,BASE_V1
+2022-09,Search,Always-on,4246.37,calendar_planning_not_attributed,synthetic,BASE_V1
+2022-09,Paid Social,Always-on,3332.96,calendar_planning_not_attributed,synthetic,BASE_V1
+2022-09,Affiliate,Always-on,2093.44,calendar_planning_not_attributed,synthetic,BASE_V1
+2022-09,Email,CRM Retention,1027.09,calendar_planning_not_attributed,synthetic,BASE_V1
+2022-09,Organic Content,Always-on,564.21,calendar_planning_not_attributed,synthetic,BASE_V1
+2022-10,Search,Always-on,4417.83,calendar_planning_not_attributed,synthetic,BASE_V1
+2022-10,Paid Social,Always-on,3033.88,calendar_planning_not_attributed,synthetic,BASE_V1
+2022-10,Affiliate,Always-on,1888.92,calendar_planning_not_attributed,synthetic,BASE_V1
+2022-10,Email,CRM Retention,936.49,calendar_planning_not_attributed,synthetic,BASE_V1
+2022-10,Organic Content,Always-on,517.51,calendar_planning_not_attributed,synthetic,BASE_V1
+2022-11,Search,Always-on,5177.08,calendar_planning_not_attributed,synthetic,BASE_V1
+2022-11,Paid Social,Always-on,4175.59,calendar_planning_not_attributed,synthetic,BASE_V1
+2022-11,Affiliate,Always-on,2382.18,calendar_planning_not_attributed,synthetic,BASE_V1
+2022-11,Email,CRM Retention,1364.13,calendar_planning_not_attributed,synthetic,BASE_V1
+2022-11,Organic Content,Always-on,733.27,calendar_planning_not_attributed,synthetic,BASE_V1
+2022-12,Search,Always-on,5184.64,calendar_planning_not_attributed,synthetic,BASE_V1
+2022-12,Paid Social,Always-on,4265.95,calendar_planning_not_attributed,synthetic,BASE_V1
+2022-12,Affiliate,Always-on,2580.36,calendar_planning_not_attributed,synthetic,BASE_V1
+2022-12,Email,CRM Retention,1255.48,calendar_planning_not_attributed,synthetic,BASE_V1
+2022-12,Organic Content,Always-on,764.19,calendar_planning_not_attributed,synthetic,BASE_V1
+2023-01,Search,Always-on,6287.42,calendar_planning_not_attributed,synthetic,BASE_V1
+2023-01,Paid Social,Always-on,4595.74,calendar_planning_not_attributed,synthetic,BASE_V1
+2023-01,Affiliate,Always-on,2906.37,calendar_planning_not_attributed,synthetic,BASE_V1
+2023-01,Email,CRM Retention,1525.91,calendar_planning_not_attributed,synthetic,BASE_V1
+2023-01,Organic Content,Always-on,762.74,calendar_planning_not_attributed,synthetic,BASE_V1
+2023-02,Search,Always-on,5624.33,calendar_planning_not_attributed,synthetic,BASE_V1
+2023-02,Paid Social,Always-on,4614.18,calendar_planning_not_attributed,synthetic,BASE_V1
+2023-02,Affiliate,Always-on,2786.73,calendar_planning_not_attributed,synthetic,BASE_V1
+2023-02,Email,CRM Retention,1493.81,calendar_planning_not_attributed,synthetic,BASE_V1
+2023-02,Organic Content,Always-on,827.2,calendar_planning_not_attributed,synthetic,BASE_V1
+2023-03,Search,Always-on,7116.31,calendar_planning_not_attributed,synthetic,BASE_V1
+2023-03,Paid Social,Always-on,5969.58,calendar_planning_not_attributed,synthetic,BASE_V1
+2023-03,Affiliate,Always-on,3120.26,calendar_planning_not_attributed,synthetic,BASE_V1
+2023-03,Email,CRM Retention,1710.59,calendar_planning_not_attributed,synthetic,BASE_V1
+2023-03,Organic Content,Always-on,957.46,calendar_planning_not_attributed,synthetic,BASE_V1
+2023-04,Search,Always-on,7017.8,calendar_planning_not_attributed,synthetic,BASE_V1
+2023-04,Paid Social,Always-on,5341.13,calendar_planning_not_attributed,synthetic,BASE_V1
+2023-04,Affiliate,Always-on,3172.45,calendar_planning_not_attributed,synthetic,BASE_V1
+2023-04,Email,CRM Retention,1759.04,calendar_planning_not_attributed,synthetic,BASE_V1
+2023-04,Organic Content,Always-on,889.03,calendar_planning_not_attributed,synthetic,BASE_V1
+2023-05,Search,Always-on,7595.25,calendar_planning_not_attributed,synthetic,BASE_V1
+2023-05,Paid Social,Always-on,5310.35,calendar_planning_not_attributed,synthetic,BASE_V1
+2023-05,Affiliate,Always-on,3373.77,calendar_planning_not_attributed,synthetic,BASE_V1
+2023-05,Email,CRM Retention,1728.73,calendar_planning_not_attributed,synthetic,BASE_V1
+2023-05,Organic Content,Always-on,994.09,calendar_planning_not_attributed,synthetic,BASE_V1
+2023-06,Search,Always-on,7607.89,calendar_planning_not_attributed,synthetic,BASE_V1
+2023-06,Paid Social,Always-on,5559.92,calendar_planning_not_attributed,synthetic,BASE_V1
+2023-06,Affiliate,Always-on,3343.02,calendar_planning_not_attributed,synthetic,BASE_V1
+2023-06,Email,CRM Retention,1664.93,calendar_planning_not_attributed,synthetic,BASE_V1
+2023-06,Organic Content,Always-on,1005.55,calendar_planning_not_attributed,synthetic,BASE_V1
+2023-07,Search,Always-on,7184.78,calendar_planning_not_attributed,synthetic,BASE_V1
+2023-07,Paid Social,Always-on,5214.74,calendar_planning_not_attributed,synthetic,BASE_V1
+2023-07,Affiliate,Always-on,3359.32,calendar_planning_not_attributed,synthetic,BASE_V1
+2023-07,Email,CRM Retention,1767.13,calendar_planning_not_attributed,synthetic,BASE_V1
+2023-07,Organic Content,Always-on,900.22,calendar_planning_not_attributed,synthetic,BASE_V1
+2023-08,Search,Always-on,7187.62,calendar_planning_not_attributed,synthetic,BASE_V1
+2023-08,Paid Social,Always-on,5367.94,calendar_planning_not_attributed,synthetic,BASE_V1
+2023-08,Affiliate,Always-on,3159.96,calendar_planning_not_attributed,synthetic,BASE_V1
+2023-08,Email,CRM Retention,1641.21,calendar_planning_not_attributed,synthetic,BASE_V1
+2023-08,Organic Content,Always-on,910.22,calendar_planning_not_attributed,synthetic,BASE_V1
+2023-09,Search,Always-on,6593.77,calendar_planning_not_attributed,synthetic,BASE_V1
+2023-09,Paid Social,Always-on,5419.42,calendar_planning_not_attributed,synthetic,BASE_V1
+2023-09,Affiliate,Always-on,3232.46,calendar_planning_not_attributed,synthetic,BASE_V1
+2023-09,Email,CRM Retention,1761.9,calendar_planning_not_attributed,synthetic,BASE_V1
+2023-09,Organic Content,Always-on,942.86,calendar_planning_not_attributed,synthetic,BASE_V1
+2023-10,Search,Always-on,6548.4,calendar_planning_not_attributed,synthetic,BASE_V1
+2023-10,Paid Social,Always-on,5739.97,calendar_planning_not_attributed,synthetic,BASE_V1
+2023-10,Affiliate,Always-on,3307.8,calendar_planning_not_attributed,synthetic,BASE_V1
+2023-10,Email,CRM Retention,1604.49,calendar_planning_not_attributed,synthetic,BASE_V1
+2023-10,Organic Content,Always-on,884.78,calendar_planning_not_attributed,synthetic,BASE_V1
+2023-11,Search,Always-on,9707.49,calendar_planning_not_attributed,synthetic,BASE_V1
+2023-11,Paid Social,Always-on,7838.36,calendar_planning_not_attributed,synthetic,BASE_V1
+2023-11,Affiliate,Always-on,4518.22,calendar_planning_not_attributed,synthetic,BASE_V1
+2023-11,Email,CRM Retention,2359.68,calendar_planning_not_attributed,synthetic,BASE_V1
+2023-11,Organic Content,Always-on,1280.75,calendar_planning_not_attributed,synthetic,BASE_V1
+2023-12,Search,Always-on,8763.31,calendar_planning_not_attributed,synthetic,BASE_V1
+2023-12,Paid Social,Always-on,7633.84,calendar_planning_not_attributed,synthetic,BASE_V1
+2023-12,Affiliate,Always-on,4443.33,calendar_planning_not_attributed,synthetic,BASE_V1
+2023-12,Email,CRM Retention,2148.9,calendar_planning_not_attributed,synthetic,BASE_V1
+2023-12,Organic Content,Always-on,1280.04,calendar_planning_not_attributed,synthetic,BASE_V1
+2024-01,Search,Always-on,12884.65,calendar_planning_not_attributed,synthetic,BASE_V1
+2024-01,Paid Social,Always-on,9932.89,calendar_planning_not_attributed,synthetic,BASE_V1
+2024-01,Affiliate,Always-on,6232.97,calendar_planning_not_attributed,synthetic,BASE_V1
+2024-01,Email,CRM Retention,3114.46,calendar_planning_not_attributed,synthetic,BASE_V1
+2024-01,Organic Content,Always-on,1541.79,calendar_planning_not_attributed,synthetic,BASE_V1

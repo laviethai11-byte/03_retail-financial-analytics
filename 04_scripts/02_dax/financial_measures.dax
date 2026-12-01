@@ -1,0 +1,720 @@
+//  MEASURE '_Measures'[New Measure]
+DEFINE
+    MEASURE '_Measures'[Sales Value] = CALCULATE(
+        SUM(FACT_order_items[sale_price])
+        ,KEEPFILTERS(
+            FACT_order_items[status] IN {"Complete","Processing","Shipped"}
+        )
+    )
+    MEASURE '_Measures'[COGS] = //sum the acquisition cost of each eligible sold item.
+    CALCULATE(
+        SUMX(
+            FACT_order_items
+            ,RELATED(DIM_inventory_items[cost])
+        )
+        ,KEEPFILTERS(
+            FACT_order_items[status] IN {"Complete","Processing","Shipped"}
+        )
+    )
+    MEASURE '_Measures'[COGS_v1] = CALCULATE(
+        SUM(DIM_inventory_items[cost])
+        ,CROSSFILTER(DIM_inventory_items[id],FACT_order_items[inventory_item_id],Both)
+        ,KEEPFILTERS(
+            FACT_order_items[status] in {"Complete","Processing","Shipped"}
+        )
+    )
+    MEASURE '_Measures'[Gross Profit] = [Sales Value] - [COGS]
+    MEASURE '_Measures'[Gross Margin %] = [Gross Profit] / [Sales Value]
+    MEASURE '_Measures'[Fulfillment Cost] = SUM(FACT_FulfillmentCost[total_fulfillment_cost])
+    MEASURE '_Measures'[Payment Fees] = SUM(FACT_PaymentFees[payment_fee])
+    MEASURE '_Measures'[Contribution Profit Before Marketing] = [Gross Profit] -
+    ([Fulfillment Cost] + [Payment Fees])
+    MEASURE '_Measures'[Contribution Margin %] = DIVIDE(
+        [Contribution Profit Before Marketing],
+        [Sales Value]
+    )
+    MEASURE '_Measures'[Fulfillment Orders] = DISTINCTCOUNT(FACT_FulfillmentCost[order_id])
+    MEASURE '_Measures'[Fulfillment Cost per Order] = DIVIDE([Fulfillment Cost],[Fulfillment Orders])
+    MEASURE '_Measures'[Payment Fee % of Sales] = DIVIDE(
+        [Payment Fees],
+        [Sales Value]
+    )
+    MEASURE '_Measures'[Marketing Expenses] = CALCULATE(SUM(FACT_MarketingSpend[marketing_spend]))
+    MEASURE '_Measures'[Contribution Profit After Marketing] = [Contribution Profit Before Marketing] - [Marketing Expenses]
+    MEASURE '_Measures'[Contribution Margin After Marketing %] = DIVIDE([Contribution Profit After Marketing],[Sales Value])
+    MEASURE '_Measures'[Operating Expenses] = CALCULATE(SUM(FACT_OperatingExpense[expense_amount]))
+    MEASURE '_Measures'[Operating Profit] = [Contribution Profit After Marketing] - [Operating Expenses]
+    MEASURE '_Measures'[Operating Margin %] = DIVIDE([Operating Profit],[Sales Value])
+    MEASURE '_Measures'[Sales Value Previous Month] = CALCULATE(
+        [Sales Value],
+        DATEADD(
+            DIM_Date[Date],
+            -1,
+            MONTH
+        )
+    )
+    MEASURE '_Measures'[Sales Growth MoM %] = DIVIDE(
+    [Sales Value] - [Sales Value Previous Month],
+    [Sales Value Previous Month]
+)
+    MEASURE '_Measures'[Operating Profit Previous Month] = CALCULATE(
+    [Operating Profit],
+    DATEADD(
+        DIM_Month[Month Start],
+        -1,
+        MONTH
+    )
+)
+    MEASURE '_Measures'[Operating Profit Growth MoM %] = DIVIDE(
+    [Operating Profit] - [Operating Profit Previous Month],
+    ABS([Operating Profit Previous Month])
+)
+    MEASURE '_Measures'[Gross Margin Previous Month] = CALCULATE(
+    [Gross Margin %],
+    DATEADD(
+        DIM_Date[Date],
+        -1,
+        MONTH
+    )
+)
+    MEASURE '_Measures'[Gross Margin Change (pp)] = (
+    [Gross Margin %] - [Gross Margin Previous Month]
+) * 100
+    MEASURE '_Measures'[Budget Amount] = SUM(FACT_Budget[budget_amount])
+    MEASURE '_Measures'[Actual Expenses] = [Marketing Expenses]
+    + [Operating Expenses]
+    MEASURE '_Measures'[Expense Budget Variance] = [Actual Expenses]
+    - [Budget Amount]
+    MEASURE '_Measures'[Expense Budget Variance %] = DIVIDE(
+    [Expense Budget Variance],
+    [Budget Amount]
+)
+    MEASURE '_Measures'[Expense Budget Status] = SWITCH(
+    TRUE(),
+    ISBLANK([Budget Amount]), "No Budget",
+    [Expense Budget Variance] > 0, "Over Budget",
+    [Expense Budget Variance] < 0, "Under Budget",
+    "On Budget"
+)
+    MEASURE '_Measures'[Actual P&L Amount] = SUMX(
+    VALUES(FACT_Budget[financial_account]),
+    CALCULATE(
+        SWITCH(
+            SELECTEDVALUE(FACT_Budget[financial_account]),
+            "Net Sales", [Sales Value],
+            "COGS", [COGS],
+            "Fulfillment", [Fulfillment Cost],
+            "Payment Fees", [Payment Fees],
+            "Marketing", [Marketing Expenses],
+            "Operating Expenses", [Operating Expenses],
+            BLANK()
+        )
+    ))
+    MEASURE '_Measures'[P&L Variance] = SUMX(
+    VALUES(FACT_Budget[financial_account]),
+    VAR AccountName =   FACT_Budget[financial_account]
+    VAR ActualAmount =  CALCULATE([Actual P&L Amount])
+    VAR BudgetAmount =  CALCULATE([Budget Amount])
+    RETURN
+        IF(
+            ISBLANK(BudgetAmount),
+            BLANK(),
+            SWITCH(
+                AccountName,
+                "Net Sales", ActualAmount - BudgetAmount,
+                BudgetAmount - ActualAmount
+            )
+        )
+)
+    MEASURE '_Measures'[P&L Variance %] = DIVIDE(
+    [P&L Variance],
+    [Budget Amount]
+)
+    MEASURE '_Measures'[Budget Net Sales] = CALCULATE(
+    [Budget Amount],
+    REMOVEFILTERS(FACT_Budget[financial_account]),
+    FACT_Budget[financial_account] = "Net Sales"
+)
+    MEASURE '_Measures'[Budget COGS] = CALCULATE(
+    [Budget Amount],
+    REMOVEFILTERS(FACT_Budget[financial_account]),
+    FACT_Budget[financial_account] = "COGS"
+)
+    MEASURE '_Measures'[Budget Fulfillment] = CALCULATE(
+    [Budget Amount],
+    REMOVEFILTERS(FACT_Budget[financial_account]),
+    FACT_Budget[financial_account] = "Fulfillment"
+)
+    MEASURE '_Measures'[Budget Payment Fees] = CALCULATE(
+    [Budget Amount],
+    REMOVEFILTERS(FACT_Budget[financial_account]),
+    FACT_Budget[financial_account] = "Payment Fees"
+)
+    MEASURE '_Measures'[Budget Marketing] = CALCULATE(
+    [Budget Amount],
+    REMOVEFILTERS(FACT_Budget[financial_account]),
+    FACT_Budget[financial_account] = "Marketing"
+)
+    MEASURE '_Measures'[Budget Operating Expenses] = CALCULATE(
+    [Budget Amount],
+    REMOVEFILTERS(FACT_Budget[financial_account]),
+    FACT_Budget[financial_account] = "Operating Expenses"
+)
+    MEASURE '_Measures'[Budget Gross Profit] = [Budget Net Sales] - [Budget COGS]
+    MEASURE '_Measures'[Budget Contribution Profit Before Marketing] = [Budget Gross Profit]
+    - [Budget Fulfillment]
+    - [Budget Payment Fees]
+    MEASURE '_Measures'[Budget Contribution Profit After Marketing] = [Budget Contribution Profit Before Marketing]
+    - [Budget Marketing]
+    MEASURE '_Measures'[Budget Operating Profit] = [Budget Contribution Profit After Marketing]
+    - [Budget Operating Expenses]
+    MEASURE '_Measures'[Budget Gross Margin %] = DIVIDE(
+    [Budget Gross Profit],
+    [Budget Net Sales]
+)
+    MEASURE '_Measures'[Budget Contribution Margin %] = DIVIDE(
+    [Budget Contribution Profit After Marketing],
+    [Budget Net Sales]
+)
+    MEASURE '_Measures'[Budget Operating Profit Margin %] = DIVIDE(
+    [Budget Operating Profit],
+    [Budget Net Sales]
+)
+    MEASURE '_Measures'[Gross Profit Variance] = [Gross Profit] - [Budget Gross Profit]
+    MEASURE '_Measures'[Contribution Profit Variance] = [Contribution Profit After Marketing]
+    - [Budget Contribution Profit After Marketing]
+    MEASURE '_Measures'[Operating Profit Variance] = [Operating Profit] - [Budget Operating Profit]
+    MEASURE '_Measures'[Operating Profit Variance %] = DIVIDE(
+    [Operating Profit Variance],
+    ABS([Budget Operating Profit])
+)
+    MEASURE '_Measures'[Operating Margin Variance (pp)] = (
+    [Operating Margin %]
+    - [Budget Operating Profit Margin %]
+) * 100
+    MEASURE '_Measures'[Items Sold] = DISTINCTCOUNT(
+    FACT_order_items[inventory_item_id]
+)
+    MEASURE '_Measures'[Average Selling Price] = DIVIDE(
+    [Sales Value],
+    [Items Sold]
+)
+    MEASURE '_Measures'[Gross Profit per Item] = DIVIDE(
+    [Gross Profit],
+    [Items Sold]
+)
+    MEASURE '_Measures'[Fulfillment Cost % of Sales] = DIVIDE(
+    [Fulfillment Cost],
+    [Sales Value]
+)
+    MEASURE '_Measures'[Marketing Cost % of Sales] = DIVIDE(
+    [Marketing Expenses],
+    [Sales Value]
+)
+    MEASURE '_Measures'[Operating Expense % of Sales] = DIVIDE(
+    [Operating Expenses],
+    [Sales Value]
+)
+    MEASURE '_Measures'[Selected Price Increase %] = SELECTEDVALUE(
+    PARAM_PriceIncrease[Value],
+    0
+)
+    MEASURE '_Measures'[Selected COGS Reduction %] = SELECTEDVALUE(
+    PARAM_COGSReduction[Value],
+    0
+)
+    MEASURE '_Measures'[Selected Fulfillment Reduction %] = SELECTEDVALUE(
+    PARAM_FulfillmentReduction[Value],
+    0
+)
+    MEASURE '_Measures'[Projected Sales] = [Sales Value] *
+(1 + [Selected Price Increase %])
+    MEASURE '_Measures'[Projected COGS] = [COGS] *
+(1 - [Selected COGS Reduction %])
+    MEASURE '_Measures'[Projected Fulfillment Cost] = [Fulfillment Cost] *
+(1 - [Selected Fulfillment Reduction %])
+    MEASURE '_Measures'[Projected Payment Fees] = //we'll assume payment fees change proportionally with sales:
+[Payment Fees] *
+DIVIDE(
+    [Projected Sales],
+    [Sales Value]
+)
+    MEASURE '_Measures'[Projected Operating Profit] = [Projected Sales]
+    - [Projected COGS]
+    - [Projected Fulfillment Cost]
+    - [Projected Payment Fees]
+    - [Marketing Expenses]
+    - [Operating Expenses]
+    MEASURE '_Measures'[Profit Improvement] = [Projected Operating Profit]
+    - [Operating Profit]
+    MEASURE '_Measures'[Profit Improvement %] = DIVIDE(
+    [Profit Improvement],
+    ABS([Operating Profit])
+)
+    MEASURE '_Measures'[Projected P&L Amount] = SUMX(
+    VALUES(FACT_Budget[financial_account]),
+    CALCULATE(
+        SWITCH(
+            SELECTEDVALUE(FACT_Budget[financial_account]),
+            "Net Sales", [Projected Sales],
+            "COGS", [Projected COGS],
+            "Fulfillment", [Projected Fulfillment Cost],
+            "Payment Fees", [Projected Payment Fees],
+            "Marketing", [Marketing Expenses], // no change
+            "Operating Expenses", [Operating Expenses],  // no change
+            BLANK()
+        )
+    )
+)
+    MEASURE '_Measures'[Price Improvement] = [Projected Sales] - [Sales Value]
+    MEASURE '_Measures'[COGS Savings] = [COGS] - [Projected COGS]
+    MEASURE '_Measures'[Fulfillment Savings] = [Fulfillment Cost] - [Projected Fulfillment Cost]
+    MEASURE '_Measures'[Payment Fee Change] = [Payment Fees] - [Projected Payment Fees]
+    MEASURE '_Measures'[Projected Impact] = SUMX(
+    VALUES(PARAM_Projection[Projected]),
+    CALCULATE(
+        SWITCH(
+            SELECTEDVALUE(PARAM_Projection[Projected]),
+            "Price Improvement", [Price Improvement],
+            "COGS Savings", [COGS Savings],
+            "Fulfillment Savings", [Fulfillment Savings],
+            "Payment Fee Change", [Payment Fee Change],
+            // "Marketing", [Marketing Expenses], // no change
+            // "Operating Expenses", [Operating Expenses],  // no change
+            BLANK()
+        )
+    )
+)
+    MEASURE '_Measures'[Sales Variance] = [Sales Value] - [Budget Net Sales]
+    MEASURE '_Measures'[Sales Variance %] = DIVIDE(
+    [Sales Variance]
+    ,ABS([Budget Net Sales])
+)
+    MEASURE '_Measures'[Margin Type] = SWITCH(
+    SELECTEDVALUE(PARAM_MarginType[Margin Type])
+    ,"Gross Margin %",[Gross Margin %]
+    ,"Contribution Margin %",[Contribution Margin %]
+    ,"Contribution Margin After Marketing %",[Contribution Margin After Marketing %]
+    ,"Operating Margin %",[Operating Margin %]
+)
+    MEASURE '_Measures'[P&L Actual] = SWITCH(
+    SELECTEDVALUE(PARAM_PnL_Layout[Line]),
+    "Net Sales",                                [Sales Value],
+    "COGS",                                     [COGS],
+    "Gross Profit",                             [Gross Profit],
+    "Fulfillment",                              [Fulfillment Cost],
+    "Payment Fees",                             [Payment Fees],
+    "Contribution Profit Before Marketing",     [Contribution Profit Before Marketing],
+    "Marketing",                                [Marketing Expenses],
+    "Contribution Profit After Marketing",      [Contribution Profit After Marketing],
+    "Operating Expenses",                       [Operating Expenses],
+    "Operating Profit",                         [Operating Profit]
+)
+    MEASURE '_Measures'[P&L Budget] = SWITCH(
+    SELECTEDVALUE(PARAM_PnL_Layout[Line]),
+    "Net Sales",                                [Budget Net Sales],
+    "COGS",                                     [Budget COGS],
+    "Gross Profit",                             [Budget Gross Profit],
+    "Fulfillment",                              [Budget Fulfillment],
+    "Payment Fees",                             [Budget Payment Fees],
+    "Contribution Profit Before Marketing",     [Budget Contribution Profit Before Marketing],
+    "Marketing",                                [Budget Marketing],
+    "Contribution Profit After Marketing",      [Budget Contribution Profit After Marketing],
+    "Operating Expenses",                       [Budget Operating Expenses],
+    "Operating Profit",                         [Budget Operating Profit]
+)
+    MEASURE '_Measures'[P&L Variance Line] = [P&L Actual] - [P&L Budget]
+    MEASURE '_Measures'[Revenue Contribution %] = DIVIDE(
+    [Sales Value],
+    CALCULATE(
+        [Sales Value],
+        ALLSELECTED(DIM_Products[category])
+    )
+)
+    MEASURE '_Measures'[Gross Profit Contribution %] = DIVIDE(
+    [Gross Profit],
+    CALCULATE(
+        [Gross Profit],
+        ALLSELECTED(DIM_Products[category])
+    )
+)
+    MEASURE '_Measures'[Category Gross Profit Rank] = IF(
+    ISINSCOPE(DIM_Products[category]),
+    RANKX(
+        ALLSELECTED(DIM_Products[category]),
+        [Gross Profit],
+        ,
+        DESC,
+        DENSE
+    )
+)
+    MEASURE '_Measures'[Total Operating Costs] = [Fulfillment Cost]
+    + [Payment Fees]
+    + [Marketing Expenses]
+    + [Operating Expenses]
+    MEASURE '_Measures'[Operating Cost-to-Sales %] = DIVIDE(
+    [Total Operating Costs],
+    [Sales Value]
+)
+    MEASURE '_Measures'[Total Operating Cost Budget] = [Budget Fulfillment]
+    + [Budget Payment Fees]
+    + [Budget Marketing]
+    + [Budget Operating Expenses]
+    MEASURE '_Measures'[Operating Cost Variance] = [Total Operating Cost Budget]
+    - [Total Operating Costs]
+    MEASURE '_Measures'[Cost Actual] = SWITCH(
+    SELECTEDVALUE(PARAM_Cost_Layout[Cost Category]),
+    "Fulfillment", [Fulfillment Cost],
+    "Payment Fees", [Payment Fees],
+    "Marketing", [Marketing Expenses],
+    "Operating Expenses", [Operating Expenses]
+)
+    MEASURE '_Measures'[Cost Budget] = SWITCH(
+    SELECTEDVALUE(PARAM_Cost_Layout[Cost Category]),
+    "Fulfillment", [Budget Fulfillment],
+    "Payment Fees", [Budget Payment Fees],
+    "Marketing", [Budget Marketing],
+    "Operating Expenses", [Budget Operating Expenses]
+)
+    MEASURE '_Measures'[Cost to Sales %] = DIVIDE(
+    [Cost Actual],
+    [Sales Value]
+)
+    MEASURE '_Measures'[Cost Variance] = [Cost Budget] - [Cost Actual]
+    MEASURE '_Measures'[Operating Profit Bridge] = SWITCH(
+    SELECTEDVALUE(PARAM_Variance_Bridge[Bridge Line]),
+
+    "Budget Operating Profit",
+        [Budget Operating Profit],
+
+    "Net Sales",
+        [Sales Value] - [Budget Net Sales],
+
+    "COGS",
+        [Budget COGS] - [COGS],
+
+    "Fulfillment",
+        [Budget Fulfillment] - [Fulfillment Cost],
+
+    "Payment Fees",
+        [Budget Payment Fees] - [Payment Fees],
+
+    "Marketing",
+        [Budget Marketing] - [Marketing Expenses],
+
+    "Operating Expenses",
+        [Budget Operating Expenses] - [Operating Expenses]
+
+    // "Actual Operating Profit",
+    //     [Operating Profit]
+)
+    MEASURE '_Measures'[Variance Bridge Check] = VAR SumOfVariances =
+    ([Sales Value] - [Budget Net Sales])
+    + ([Budget COGS] - [COGS])
+    + ([Budget Fulfillment] - [Fulfillment Cost])
+    + ([Budget Payment Fees] - [Payment Fees])
+    + ([Budget Marketing] - [Marketing Expenses])
+    + ([Budget Operating Expenses] - [Operating Expenses])
+RETURN
+    [Operating Profit Variance] - SumOfVariances
+    MEASURE '_Measures'[P&L Account Sort] = SWITCH(
+    SELECTEDVALUE(FACT_Budget[financial_account]),
+    "Net Sales", 1,
+    "COGS", 2,
+    "Fulfillment", 3,
+    "Payment Fees", 4,
+    "Marketing", 5,
+    "Operating Expenses", 6,
+    99
+)
+    MEASURE '_Measures'[Operating Profit Comparison] = SWITCH(
+    SELECTEDVALUE(PARAM_ProfiSimulate[Type])
+    ,"Actual Operating Profit",[Operating Profit]
+    ,"Projected Operating Profit",[Projected Operating Profit]
+)
+    MEASURE '_Measures'[QC Gross Profit] = [Gross Profit]
+    - ([Sales Value] - [COGS])
+    MEASURE '_Measures'[QC Contribution Profit] = [Contribution Profit After Marketing]
+    - (
+        [Gross Profit]
+        - [Fulfillment Cost]
+        - [Payment Fees]
+        - [Marketing Expenses]
+    )
+    MEASURE '_Measures'[QC Overall Status] = VAR Tolerance = 0.01
+VAR GP = [QC Gross Profit]
+VAR CP = [QC Contribution Profit]
+VAR OP = [QC Operating Profit]
+VAR BV = [QC Budget Variance]
+VAR SC = [Scenario Reconciliation]
+RETURN
+IF(
+    ISBLANK(GP)
+        || ISBLANK(CP)
+        || ISBLANK(OP)
+        || ISBLANK(BV)
+        || ISBLANK(SC),
+    "CHECK",
+    IF(
+        ABS(GP) < Tolerance
+            && ABS(CP) < Tolerance
+            && ABS(OP) < Tolerance
+            && ABS(BV) < Tolerance
+            && ABS(SC) < Tolerance,
+        "PASS",
+        "CHECK"
+    )
+)
+    MEASURE '_Measures'[QC Operating Profit] = [Operating Profit]
+    - (
+        [Sales Value]
+        - [COGS]
+        - [Fulfillment Cost]
+        - [Payment Fees]
+        - [Marketing Expenses]
+        - [Operating Expenses]
+    )
+    MEASURE '_Measures'[QC Budget Variance] = [Variance Bridge Check]
+    MEASURE '_Measures'[Scenario Reconciliation] = [Profit Improvement]
+    - (
+        [Net Pricing Impact]
+        + [COGS Savings]
+        + [Fulfillment Savings]
+    )
+    MEASURE '_Measures'[Net Pricing Impact] = ([Projected Sales] - [Sales Value])
+    - ([Projected Payment Fees] - [Payment Fees])
+    MEASURE '_Measures'[Gross Margin Variance] = [Gross Margin %] - [Budget Gross Margin %]
+    MEASURE '_Measures'[Cost Actual Display] = IF(
+    ISINSCOPE(PARAM_Cost_Layout[Cost Category]),
+    [Cost Actual],
+    [Total Operating Costs]
+)
+    MEASURE '_Measures'[Cost Budget Display] = IF(
+    ISINSCOPE(PARAM_Cost_Layout[Cost Category]),
+    [Cost Budget],
+    [Total Operating Cost Budget]
+)
+    MEASURE '_Measures'[Cost Variance Display] = [Cost Budget Display] - [Cost Actual Display]
+    MEASURE '_Measures'[Cost to Sales % Display] = DIVIDE(
+    [Cost Actual Display],
+    [Sales Value]
+)
+    MEASURE '_Measures'[Budget Operating Cost-to-Sales %] = DIVIDE(
+    [Total Operating Cost Budget],
+    [Budget Net Sales]
+)
+    MEASURE '_Measures'[Operating Cost-to-Sales Variance (pp)] = (
+    [Operating Cost-to-Sales %]
+    - [Budget Operating Cost-to-Sales %]
+) * 100
+    MEASURE '_Measures'[Fulfillment Cost per Order PY] = VAR PreviousMonths =
+    SELECTCOLUMNS(
+        VALUES(DIM_Month[Month Start]),
+        "Month Start", EDATE(DIM_Month[Month Start], -12)
+    )
+RETURN
+    CALCULATE(
+        [Fulfillment Cost per Order],
+        REMOVEFILTERS(DIM_Month),
+        TREATAS(PreviousMonths, DIM_Month[Month Start])
+    )
+    MEASURE '_Measures'[Fulfillment Cost per Order YoY] = [Fulfillment Cost per Order]
+    - [Fulfillment Cost per Order PY]
+    MEASURE '_Measures'[Cost Result] = SWITCH(
+    SELECTEDVALUE(PARAM_Cost_Efficiency[Cost Result]),
+    "Operating Cost-to-Sales %",[Operating Cost-to-Sales %],
+    "Operating Margin %",[Operating Margin %]
+)
+    MEASURE '_Measures'[P&L Variance Color] = SWITCH(
+    TRUE(),
+    ISBLANK([P&L Variance]), "#808080",
+    [P&L Variance] > 0, "#16A596",
+    [P&L Variance] < 0, "#EA6C50",
+    "#808080"
+)
+    MEASURE '_Measures'[Projected P&L] = SWITCH(
+    SELECTEDVALUE(PARAM_PnL_Layout[Line]),
+    "Net Sales",                                [Projected Sales],
+    "COGS",                                     [Projected COGS],
+    "Gross Profit",                             [Projected Gross Profit],
+    "Fulfillment",                              [Projected Fulfillment Cost],
+    "Payment Fees",                             [Projected Payment Fees],
+    "Contribution Profit Before Marketing",     [Projected Contribution Profit Before Marketing],
+    "Marketing",                                [Marketing Expenses],
+    "Contribution Profit After Marketing",      [Projected Contribution Profit After Marketing],
+    "Operating Expenses",                       [Operating Expenses],
+    "Operating Profit",                         [Projected Operating Profit]
+)
+    MEASURE '_Measures'[Projected Gross Profit] = [Projected Sales] - [Projected COGS]
+    MEASURE '_Measures'[Projected Contribution Profit Before Marketing] = [Projected Gross Profit] - ([Projected Fulfillment Cost] + [Projected Payment Fees])
+    MEASURE '_Measures'[Projected Contribution Profit After Marketing] = [Projected Contribution Profit Before Marketing] - [Marketing Expenses]
+    MEASURE '_Measures'[Projected P&L Variance Line] = [Projected P&L] - [P&L Actual]
+    MEASURE '_Measures'[Projected P&L Variance Color] = VAR AccountName = SELECTEDVALUE(PARAM_PnL_Layout[Line])
+VAR _Variance = [Projected P&L Variance Line]
+VAR IsCost = 
+    AccountName IN {
+        "COGS",
+        "Fulfillment",
+        "Payment Fees",
+        "Marketing",
+        "Operating Expenses"
+    }
+
+VAR ProfitImpact =
+    IF(IsCost, -_Variance, _Variance)
+
+RETURN
+    SWITCH(
+        TRUE(),
+        ISBLANK(_Variance), "#808080",
+        ProfitImpact > 0, "#16A596",
+        ProfitImpact < 0, "#EA6C50",
+        "#808080"
+    )
+    MEASURE '_Measures'[Projected Operating Margin] = DIVIDE([Projected Operating Profit],[Projected Sales])
+    MEASURE '_Measures'[Margin Improvement (pp)] = ([Projected Operating Margin] - [Operating Margin %])*100
+    MEASURE '_Measures'[P&L Background Color] = VAR SelectedLine =
+    SELECTEDVALUE(param_PnL_Layout[Line])
+RETURN
+    SWITCH(
+        SelectedLine,
+        "Gross Profit", "#E0E5F0",
+        "Contribution Profit Before Marketing", "#E0E5F0",
+        "Contribution Profit After Marketing", "#E0E5F0",
+        "Operating Profit", "#40619B",
+        "#FFFFFF"
+    )
+    MEASURE '_Measures'[P&L Font Color] = VAR SelectedLine =
+    SELECTEDVALUE(PARAM_PnL_Layout[Line])
+RETURN
+    SWITCH(
+        SelectedLine,
+        "Operating Profit", "#FFFFFF",
+        "#333333"
+    )
+
+EVALUATE
+    SUMMARIZECOLUMNS(
+        "Sales Value", [Sales Value],
+        "COGS", [COGS],
+        "COGS_v1", [COGS_v1],
+        "Gross Profit", [Gross Profit],
+        "Gross Margin %", [Gross Margin %],
+        "Fulfillment Cost", [Fulfillment Cost],
+        "Payment Fees", [Payment Fees],
+        "Contribution Profit Before Marketing", [Contribution Profit Before Marketing],
+        "Contribution Margin %", [Contribution Margin %],
+        "Fulfillment Orders", [Fulfillment Orders],
+        "Fulfillment Cost per Order", [Fulfillment Cost per Order],
+        "Payment Fee % of Sales", [Payment Fee % of Sales],
+        "Marketing Expenses", [Marketing Expenses],
+        "Contribution Profit After Marketing", [Contribution Profit After Marketing],
+        "Contribution Margin After Marketing %", [Contribution Margin After Marketing %],
+        "Operating Expenses", [Operating Expenses],
+        "Operating Profit", [Operating Profit],
+        "Operating Margin %", [Operating Margin %],
+        "Sales Value Previous Month", [Sales Value Previous Month],
+        "Sales Growth MoM %", [Sales Growth MoM %],
+        "Operating Profit Previous Month", [Operating Profit Previous Month],
+        "Operating Profit Growth MoM %", [Operating Profit Growth MoM %],
+        "Gross Margin Previous Month", [Gross Margin Previous Month],
+        "Gross Margin Change (pp)", [Gross Margin Change (pp)],
+        "Budget Amount", [Budget Amount],
+        "Actual Expenses", [Actual Expenses],
+        "Expense Budget Variance", [Expense Budget Variance],
+        "Expense Budget Variance %", [Expense Budget Variance %],
+        "Expense Budget Status", [Expense Budget Status],
+        "Actual P&L Amount", [Actual P&L Amount],
+        "P&L Variance", [P&L Variance],
+        "P&L Variance %", [P&L Variance %],
+        "Budget Net Sales", [Budget Net Sales],
+        "Budget COGS", [Budget COGS],
+        "Budget Fulfillment", [Budget Fulfillment],
+        "Budget Payment Fees", [Budget Payment Fees],
+        "Budget Marketing", [Budget Marketing],
+        "Budget Operating Expenses", [Budget Operating Expenses],
+        "Budget Gross Profit", [Budget Gross Profit],
+        "Budget Contribution Profit Before Marketing", [Budget Contribution Profit Before Marketing],
+        "Budget Contribution Profit After Marketing", [Budget Contribution Profit After Marketing],
+        "Budget Operating Profit", [Budget Operating Profit],
+        "Budget Gross Margin %", [Budget Gross Margin %],
+        "Budget Contribution Margin %", [Budget Contribution Margin %],
+        "Budget Operating Profit Margin %", [Budget Operating Profit Margin %],
+        "Gross Profit Variance", [Gross Profit Variance],
+        "Contribution Profit Variance", [Contribution Profit Variance],
+        "Operating Profit Variance", [Operating Profit Variance],
+        "Operating Profit Variance %", [Operating Profit Variance %],
+        "Operating Margin Variance (pp)", [Operating Margin Variance (pp)],
+        "Items Sold", [Items Sold],
+        "Average Selling Price", [Average Selling Price],
+        "Gross Profit per Item", [Gross Profit per Item],
+        "Fulfillment Cost % of Sales", [Fulfillment Cost % of Sales],
+        "Marketing Cost % of Sales", [Marketing Cost % of Sales],
+        "Operating Expense % of Sales", [Operating Expense % of Sales],
+        "Selected Price Increase %", [Selected Price Increase %],
+        "Selected COGS Reduction %", [Selected COGS Reduction %],
+        "Selected Fulfillment Reduction %", [Selected Fulfillment Reduction %],
+        "Projected Sales", [Projected Sales],
+        "Projected COGS", [Projected COGS],
+        "Projected Fulfillment Cost", [Projected Fulfillment Cost],
+        "Projected Payment Fees", [Projected Payment Fees],
+        "Projected Operating Profit", [Projected Operating Profit],
+        "Profit Improvement", [Profit Improvement],
+        "Profit Improvement %", [Profit Improvement %],
+        "Projected P&L Amount", [Projected P&L Amount],
+        "Price Improvement", [Price Improvement],
+        "COGS Savings", [COGS Savings],
+        "Fulfillment Savings", [Fulfillment Savings],
+        "Payment Fee Change", [Payment Fee Change],
+        "Projected Impact", [Projected Impact],
+        "Sales Variance", [Sales Variance],
+        "Sales Variance %", [Sales Variance %],
+        "Margin Type", [Margin Type],
+        "New Measure", [New Measure],
+        "P&L Actual", [P&L Actual],
+        "P&L Budget", [P&L Budget],
+        "P&L Variance Line", [P&L Variance Line],
+        "Revenue Contribution %", [Revenue Contribution %],
+        "Gross Profit Contribution %", [Gross Profit Contribution %],
+        "Category Gross Profit Rank", [Category Gross Profit Rank],
+        "Total Operating Costs", [Total Operating Costs],
+        "Operating Cost-to-Sales %", [Operating Cost-to-Sales %],
+        "Total Operating Cost Budget", [Total Operating Cost Budget],
+        "Operating Cost Variance", [Operating Cost Variance],
+        "Cost Actual", [Cost Actual],
+        "Cost Budget", [Cost Budget],
+        "Cost to Sales %", [Cost to Sales %],
+        "Cost Variance", [Cost Variance],
+        "Operating Profit Bridge", [Operating Profit Bridge],
+        "Variance Bridge Check", [Variance Bridge Check],
+        "P&L Account Sort", [P&L Account Sort],
+        "Operating Profit Comparison", [Operating Profit Comparison],
+        "QC Gross Profit", [QC Gross Profit],
+        "QC Contribution Profit", [QC Contribution Profit],
+        "QC Overall Status", [QC Overall Status],
+        "QC Operating Profit", [QC Operating Profit],
+        "QC Budget Variance", [QC Budget Variance],
+        "Scenario Reconciliation", [Scenario Reconciliation],
+        "Net Pricing Impact", [Net Pricing Impact],
+        "Gross Margin Variance", [Gross Margin Variance],
+        "Cost Actual Display", [Cost Actual Display],
+        "Cost Budget Display", [Cost Budget Display],
+        "Cost Variance Display", [Cost Variance Display],
+        "Cost to Sales % Display", [Cost to Sales % Display],
+        "Budget Operating Cost-to-Sales %", [Budget Operating Cost-to-Sales %],
+        "Operating Cost-to-Sales Variance (pp)", [Operating Cost-to-Sales Variance (pp)],
+        "Fulfillment Cost per Order PY", [Fulfillment Cost per Order PY],
+        "Fulfillment Cost per Order YoY", [Fulfillment Cost per Order YoY],
+        "Cost Result", [Cost Result],
+        "P&L Variance Color", [P&L Variance Color],
+        "Projected P&L", [Projected P&L],
+        "Projected Gross Profit", [Projected Gross Profit],
+        "Projected Contribution Profit Before Marketing", [Projected Contribution Profit Before Marketing],
+        "Projected Contribution Profit After Marketing", [Projected Contribution Profit After Marketing],
+        "Projected P&L Variance Line", [Projected P&L Variance Line],
+        "Projected P&L Variance Color", [Projected P&L Variance Color],
+        "Projected Operating Margin", [Projected Operating Margin],
+        "Margin Improvement (pp)", [Margin Improvement (pp)],
+        "P&L Background Color", [P&L Background Color],
+        "P&L Font Color", [P&L Font Color]
+    )
